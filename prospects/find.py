@@ -40,7 +40,7 @@ FIELDS = ",".join([
 SOCIAL = ("facebook.com", "fb.com", "instagram.com", "yelp.com", "nextdoor.com", "thumbtack.com",
           "angi.com", "homeadvisor.com", "linktr.ee", "google.com", "business.site", "g.page", "tiktok.com")
 BAD_EMAIL = re.compile(r"(example\.|sentry|wixpress|godaddy|domain\.com|yourdomain|email\.com|\.png|\.jpg|\.gif|\.webp|@2x)", re.I)
-PARKED = re.compile(r'location\.href\s*=\s*["\']/lander|lander_system|ap:\s*"parking"|this domain (?:is|may be) for sale|domain is parked|parkingcrew|sedoparking|bodis\.com', re.I)
+PARKED = re.compile(r'location\.href\s*=\s*["\']/lander|lander_system|ap:\s*"parking"|this domain (?:is|may be) for sale|domain registration has expired|id="expired-banner"|domain is parked|parkingcrew|sedoparking|bodis\.com', re.I)
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 CTX = ssl.create_default_context()
@@ -133,7 +133,7 @@ def check_site(url):
         info["problems"].append("not secure (no https)")
     if 'name="viewport"' not in low and "name='viewport'" not in low:
         info["problems"].append("not mobile-friendly")
-    dash = r"\s*(?:-|–|&#8211;|&ndash;)\s*"
+    dash = r"\s*(?:-|–|—|&#x?[0-9a-f]+;|&[nm]dash;)\s*"  # 2011–2026 however the dash is written
     years = [] if re.search(r"(?:©|&copy;|copyright)[^<]{0,40}getfullyear", low) else [
         int(y) for y in re.findall(r"(?:©|&copy;|copyright)\s*(?:(?:19|20)\d{2}" + dash + r")?((?:19|20)\d{2})(?!" + dash + r")", low)]
     if years and max(years) <= dt.date.today().year - 3:
@@ -236,10 +236,14 @@ def main():
         print(f"{q}: {found} businesses")
 
     order = {"A": 0, "B": 1, "C": 2}
-    new.sort(key=lambda p: (order[p["tier"]], -(p["reviews"] or 0)))
-    write_outputs(new, today)
+    # the day's file lists every lead found today, so a second run doesn't overwrite the first
+    day = [p for p in db["places"].values() if p.get("found") == today and p.get("tier")]
+    day.sort(key=lambda p: (order[p["tier"]], -(p["reviews"] or 0)))
+    write_outputs(day, today)
     counts = {t: sum(p["tier"] == t for p in new) for t in "ABC"}
     print(f"\n{len(new)} new leads: {counts['A']} call/text (A), {counts['B']} email (B), {counts['C']} call (C)")
+    if len(day) > len(new):
+        print(f"({len(day)} leads found today in all, listed together in the day's file)")
     print(f"-> prospects/data/leads-{today}.md")
 
 
