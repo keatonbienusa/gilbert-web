@@ -30,7 +30,7 @@ Keep it a local file: do not publish a real business's site to a public link unt
 Tailor each preview to what the business really does (read its reviews and photos), with its own colours and character but the reference design's scroll effects.
 Images: only photos the business uploaded itself (not customers' photos) plus free-licence (CC0) stock for backgrounds; note which is which in the file.
 Embed images in index.html as data URIs so the single file opens with pictures in the app viewer.
-Save a phone screenshot as `clients/<slug>/preview-phone.png`: the first text sends that screenshot, and the link only goes out after they say yes.
+Save a phone screenshot as `clients/<slug>/preview-phone.jpg`: the first text sends that screenshot, and the link only goes out after they say yes.
 Then `python3 prospects/mark.py "<name>" preview-sent`.
 
 ## Places API key
