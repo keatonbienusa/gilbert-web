@@ -20,6 +20,7 @@ Usage:
   python3 prospects/find.py --searches 3    # fewer searches
   python3 prospects/find.py --niche "pool service" --city "Gilbert, AZ"
   python3 prospects/find.py --dry-run       # show which searches are due, call nothing
+  python3 prospects/find.py --recheck 2026-12-03   # re-check that day's lead websites, no searches
 """
 import argparse, csv, datetime as dt, json, os, re, ssl, sys, time, urllib.error, urllib.request
 from html import unescape
@@ -39,6 +40,7 @@ FIELDS = ",".join([
 SOCIAL = ("facebook.com", "fb.com", "instagram.com", "yelp.com", "nextdoor.com", "thumbtack.com",
           "angi.com", "homeadvisor.com", "linktr.ee", "google.com", "business.site", "g.page", "tiktok.com")
 BAD_EMAIL = re.compile(r"(example\.|sentry|wixpress|godaddy|domain\.com|yourdomain|email\.com|\.png|\.jpg|\.gif|\.webp|@2x)", re.I)
+PARKED = re.compile(r'location\.href\s*=\s*["\']/lander|lander_system|ap:\s*"parking"|this domain (?:is|may be) for sale|domain is parked|parkingcrew|sedoparking|bodis\.com', re.I)
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 CTX = ssl.create_default_context()
@@ -83,31 +85,57 @@ def classify_site(url):
     return "site"
 
 
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    t0 = time.time()
+    with urllib.request.urlopen(req, timeout=12, context=CTX) as r:
+        html = r.read(600_000).decode(errors="replace")
+        return html, r.geturl(), time.time() - t0
+
+
 def check_site(url):
-    """Fetch the homepage and note problems a business owner would care about."""
+    """Fetch the homepage and note problems a business owner would care about.
+
+    Only a clear answer from the site's own server (404, 410, 5xx) counts as a dead site.
+    Anything else (DNS failure, timeout, proxy refusal) is "could not check": a network
+    that blocks a host must never turn a working site into a "your site is down" lead.
+    """
     info = {"problems": [], "emails": [], "fetched": False}
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        t0 = time.time()
-        with urllib.request.urlopen(req, timeout=12, context=CTX) as r:
-            html = r.read(600_000).decode(errors="replace")
-            final = r.geturl()
-        secs = time.time() - t0
-    except Exception as e:  # dead site, bad certificate, blocked host...
-        reason = str(getattr(e, "reason", e))
-        if "proxy" in reason.lower() or "403" in reason:
-            info["problems"].append("could not check (network blocked)")
-        else:
-            info["problems"].append("site did not load")
+    tries = [url]
+    if url.startswith("http://"):  # many listings say http:// for sites that serve https
+        tries.insert(0, "https://" + url[len("http://"):])
+    last, html = None, None
+    for u in tries:
+        try:
+            html, final, secs = fetch(u)
+            break
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code in (404, 410) or e.code >= 500:
+                continue
+            break
+        except Exception as e:
+            last = e
+    if html is None:
+        if isinstance(last, urllib.error.HTTPError) and (last.code in (404, 410) or last.code >= 500):
+            info["problems"].append(f"site did not load (error {last.code})")
             info["dead"] = True
+        else:
+            info["problems"].append("could not check (" + str(getattr(last, "reason", last))[:60] + ")")
         return info
     info["fetched"] = True
     low = html.lower()
+    if PARKED.search(low):
+        info["problems"] = ["domain is parked: no real website"]
+        info["dead"] = True
+        return info
     if not final.startswith("https://"):
         info["problems"].append("not secure (no https)")
     if 'name="viewport"' not in low and "name='viewport'" not in low:
         info["problems"].append("not mobile-friendly")
-    years = [int(y) for y in re.findall(r"(?:©|&copy;|copyright)\s*(?:\d{4}\s*[-–]\s*)?((?:19|20)\d{2})", low)]
+    dash = r"\s*(?:-|–|&#8211;|&ndash;)\s*"
+    years = [] if re.search(r"(?:©|&copy;|copyright)[^<]{0,40}getfullyear", low) else [
+        int(y) for y in re.findall(r"(?:©|&copy;|copyright)\s*(?:(?:19|20)\d{2}" + dash + r")?((?:19|20)\d{2})(?!" + dash + r")", low)]
     if years and max(years) <= dt.date.today().year - 3:
         info["problems"].append(f"looks outdated (copyright {max(years)})")
     if secs > 5:
@@ -153,9 +181,12 @@ def main():
     ap.add_argument("--niche")
     ap.add_argument("--city")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--recheck", metavar="DATE", help="re-check the websites of leads found on DATE (YYYY-MM-DD) and rewrite that day's leads files; no searches")
     args = ap.parse_args()
 
     db = load_db()
+    if args.recheck:
+        return recheck(db, args.recheck)
     queries = due_searches(db, args)
     if args.dry_run:
         print("Searches due:", *queries, sep="\n  ")
@@ -210,6 +241,26 @@ def main():
     counts = {t: sum(p["tier"] == t for p in new) for t in "ABC"}
     print(f"\n{len(new)} new leads: {counts['A']} call/text (A), {counts['B']} email (B), {counts['C']} call (C)")
     print(f"-> prospects/data/leads-{today}.md")
+
+
+def recheck(db, day):
+    leads = []
+    for p in db["places"].values():
+        if p.get("found") != day or not p.get("tier"):
+            continue
+        if p["site_kind"] == "site":
+            for k in ("problems", "emails", "fetched", "dead"):
+                p.pop(k, None)
+            p.update(check_site(p["website"]))
+        p["tier"] = tier(p)
+        if p["tier"]:
+            leads.append(p)
+    save_db(db)
+    order = {"A": 0, "B": 1, "C": 2}
+    leads.sort(key=lambda p: (order[p["tier"]], -(p["reviews"] or 0)))
+    write_outputs(leads, day)
+    counts = {t: sum(p["tier"] == t for p in leads) for t in "ABC"}
+    print(f"{len(leads)} leads after re-check: {counts['A']} A, {counts['B']} B, {counts['C']} C")
 
 
 def write_outputs(leads, today):

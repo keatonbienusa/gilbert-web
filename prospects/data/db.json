@@ -3,8 +3,10 @@
   "ChIJ-8auF-WpK4cRFaPRnI_2krs": {
    "address": "2300 W San Angelo St, Gilbert, AZ 85233, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "extraxclean@gmail.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ-8auF-WpK4cRFaPRnI_2krs",
    "maps": "https://maps.google.com/?cid=13516136528364020501&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -13,14 +15,14 @@
    "outcome": null,
    "phone": "(602) 905-2368",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 5,
    "reviews": 12,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://extraxclean.com/cleaning-services-gilbert"
   },
@@ -28,7 +30,7 @@
    "address": "S Hall Cir, Mesa, AZ 85204, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ-VKufJjCY4IRt7Xxe98-Zy8",
    "maps": "https://maps.google.com/?cid=3415767971961877943&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -36,15 +38,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 434-0642",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Mesa, AZ",
    "rating": 5,
    "reviews": 36,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.bloomcleanaz.com/"
   },
@@ -52,7 +52,7 @@
    "address": "644 E Southern Ave #202, Mesa, AZ 85204, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ0YCtFwCpK4cRTKIFn8gZ9qo",
    "maps": "https://maps.google.com/?cid=12319062180170670668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -61,14 +61,14 @@
    "outcome": null,
    "phone": "(623) 469-2977",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.8,
    "reviews": 24,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://themaidseastvalley.com/"
   },
@@ -76,7 +76,7 @@
    "address": "1501 E Baseline Rd Ste 110, Gilbert, AZ 85233, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ0YnGsnCpK4cRLSemZduJKJU",
    "maps": "https://maps.google.com/?cid=10747992086115919661&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -84,23 +84,24 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 588-6556",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 166,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://heartfelthomewatch.com/"
   },
   "ChIJ0_tVRsirK4cR4Zs3wncw_1k": {
    "address": "735 E Del Rio St, Chandler, AZ 85225, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "paularuizibarra68@gmail.com",
+    "paularuizibarra68@gmail.com\\"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ0_tVRsirK4cR4Zs3wncw_1k",
    "maps": "https://maps.google.com/?cid=6484955279354469345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -108,24 +109,21 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 821-6848",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.3,
    "reviews": 17,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://paulascleaningaz.com/"
   },
   "ChIJ2-_PUbGpK4cRcaW6-qBN8WE": {
    "address": "745 N Gilbert Rd #126, Gilbert, AZ 85234, USA",
    "contacted": null,
-   "dead": true,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ2-_PUbGpK4cRcaW6-qBN8WE",
    "maps": "https://maps.google.com/?cid=7057507444862920049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -134,22 +132,23 @@
    "outcome": null,
    "phone": "(480) 550-8282",
    "problems": [
-    "site did not load"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 614,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://twomaidscleaning.com/gilbert"
   },
   "ChIJ215f0FJJKocRlcefHxIlEOo": {
    "address": "971 N Gilbert Rd #213, Gilbert, AZ 85234, USA",
    "contacted": null,
+   "dead": true,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ215f0FJJKocRlcefHxIlEOo",
    "maps": "https://maps.google.com/?cid=16866021364272711573&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -158,14 +157,14 @@
    "outcome": null,
    "phone": "(480) 463-6237",
    "problems": [
-    "could not check (network blocked)"
+    "domain is parked: no real website"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.4,
    "reviews": 37,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": "A",
    "type": "Services",
    "website": "https://www.arizonacertifiedcleanersllc.com/"
   },
@@ -227,7 +226,7 @@
    "address": "1530 W Houston Ave, Gilbert, AZ 85233, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ5ege1LKpK4cRv38W53Wn92c",
    "maps": "https://maps.google.com/?cid=7491640629984133055&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -236,14 +235,14 @@
    "outcome": null,
    "phone": "(480) 907-3402",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.6,
    "reviews": 1628,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://theperfectclean.com/gilbert"
   },
@@ -251,7 +250,7 @@
    "address": "1905 S MacDonald, Mesa, AZ 85210, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ7RQB5MQpnYcRxlcvcZkwUKM",
    "maps": "https://maps.google.com/?cid=11767959261906163654&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -259,15 +258,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 466-3501",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 5,
    "reviews": 10,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.shineeffectcleaningservices.com/"
   },
@@ -292,9 +289,8 @@
   "ChIJ9yW2pq6pK4cRFdT5fcwclsQ": {
    "address": "7233 E Baseline Rd Ste 114, Mesa, AZ 85209, USA",
    "contacted": null,
-   "dead": true,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ9yW2pq6pK4cRFdT5fcwclsQ",
    "maps": "https://maps.google.com/?cid=14165541342552904725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -303,22 +299,25 @@
    "outcome": null,
    "phone": "(480) 218-6687",
    "problems": [
-    "site did not load"
+    "looks outdated (copyright 2019)",
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.8,
    "reviews": 27,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": "C",
    "type": "Services",
    "website": "http://www.maidsonthespot.net/"
   },
   "ChIJ9zoFpTwizicRXTFy1IJs-gk": {
    "address": "5932 E Brown Rd, Mesa, AZ 85205, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "mesa@5starhomecleaning.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ9zoFpTwizicRXTFy1IJs-gk",
    "maps": "https://maps.google.com/?cid=719006399684817245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -327,23 +326,25 @@
    "outcome": null,
    "phone": "(480) 405-5034",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.9,
    "reviews": 923,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://mesa5starcleaning.com/"
   },
   "ChIJA8pHOYyrK4cRY2ELEiKTkHQ": {
    "address": "2301 S Stearman Dr, Chandler, AZ 85286, USA",
    "contacted": null,
-   "dead": true,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "contact@247everything.com",
+    "needhelp@ziston.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJA8pHOYyrK4cRY2ELEiKTkHQ",
    "maps": "https://maps.google.com/?cid=8399375079586881891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -351,15 +352,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(602) 702-6581",
-   "problems": [
-    "site did not load"
-   ],
+   "problems": [],
    "query": "house cleaning in Chandler, AZ",
    "rating": 5,
    "reviews": 95,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://247everything.com/"
   },
@@ -367,7 +366,7 @@
    "address": "715 N Arrowhead Dr #3, Chandler, AZ 85225, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJB8Jjqj1VkmcRwOOdX9rW1og",
    "maps": "https://maps.google.com/?cid=9860304667569677248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -375,15 +374,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 351-2410",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.8,
    "reviews": 59,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://phoenixcleaningpros.co/?utm_source=googlebusinessprofile&utm_medium=organic&utm_campaign=Google+Business+Profile"
   },
@@ -410,7 +407,7 @@
    "address": "6859 E Rembrandt Ave Ste 128, Mesa, AZ 85212, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJC4aqoW1VKocR-rRNIOAKyt8",
    "maps": "https://maps.google.com/?cid=16125713373484397818&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -418,15 +415,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 571-7707",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.9,
    "reviews": 218,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.sunlifecleaning.com/"
   },
@@ -434,7 +429,7 @@
    "address": "1027 E Boston St, Gilbert, AZ 85295, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJEwmfSWFaRAARoYJeltVHBu0",
    "maps": "https://maps.google.com/?cid=17079417619525567137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -442,15 +437,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 818-9659",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 5,
    "reviews": 26,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://blackbeltcleanersaz.com/"
   },
@@ -475,9 +468,10 @@
   "ChIJF80DfZqlK4cR9St98Dk47gs": {
    "address": "6020 E Brown Rd #107, Mesa, AZ 85205, USA",
    "contacted": null,
-   "dead": true,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "sparklehaus@sparklehaus.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJF80DfZqlK4cR9St98Dk47gs",
    "maps": "https://maps.google.com/?cid=859686400373369845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -486,14 +480,14 @@
    "outcome": null,
    "phone": "(602) 693-1001",
    "problems": [
-    "site did not load"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.8,
    "reviews": 124,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://www.sparklehaus.com/"
   },
@@ -518,8 +512,10 @@
   "ChIJG2KsLdCpK4cRn_Sgj7XaHDE": {
    "address": "1241 E Broadway Rd #9, Mesa, AZ 85204, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "karinashouseandoffice@gmail.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJG2KsLdCpK4cRn_Sgj7XaHDE",
    "maps": "https://maps.google.com/?cid=3538943880539993247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -528,14 +524,14 @@
    "outcome": null,
    "phone": "(480) 560-6637",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.7,
    "reviews": 29,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://karinashouseandoffice.com/"
   },
@@ -561,9 +557,8 @@
   "ChIJGwBEGh-qK4cRUwKAJDy7uJI": {
    "address": "1999 N Arizona Ave, Chandler, AZ 85225, USA",
    "contacted": null,
-   "dead": true,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJGwBEGh-qK4cRUwKAJDy7uJI",
    "maps": "https://maps.google.com/?cid=10572405992237040211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -571,15 +566,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(602) 615-0209",
-   "problems": [
-    "site did not load"
-   ],
+   "problems": [],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.9,
    "reviews": 33,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://myazcc.com/"
   },
@@ -605,7 +598,7 @@
    "address": "646 W Broadway Rd #401, Mesa, AZ 85210, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJI-U3KPunK4cRIwjgMzrZ89o",
    "maps": "https://maps.google.com/?cid=15777192763610630179&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -613,23 +606,23 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 637-0763",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Mesa, AZ",
    "rating": 5,
    "reviews": 872,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://enviro-master.com/commercial-cleaning-locations/phoenix-arizona/?utm_source=gbp&utm_medium=organic"
   },
   "ChIJJ0T-iHCzGYgRhAaTmZYUeso": {
    "address": "405 N Gilbert Rd, Gilbert, AZ 85234, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "info@elitemaidshousecleaning.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJJ0T-iHCzGYgRhAaTmZYUeso",
    "maps": "https://maps.google.com/?cid=14589996579874342532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -638,22 +631,24 @@
    "outcome": null,
    "phone": "(480) 933-1692",
    "problems": [
-    "could not check (network blocked)"
+    "looks outdated (copyright 2023)"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 192,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": "B",
    "type": "Services",
    "website": "https://elitemaidshousecleaning.com/gilbert"
   },
   "ChIJK4UnMdzZZSwRSHan1FEWzxE": {
    "address": "1800 E Covina St, Mesa, AZ 85203, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "tc.cleaningaz@gmail.com\\"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJK4UnMdzZZSwRSHan1FEWzxE",
    "maps": "https://maps.google.com/?cid=1283268959539787336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -661,15 +656,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 310-8040",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.9,
    "reviews": 38,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.tccleaningaz.com/"
   },
@@ -677,7 +670,7 @@
    "address": "2210 S Mill Ave #10, Tempe, AZ 85282, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJMUaIMaoPK4cRSMtYEAdhs1w",
    "maps": "https://maps.google.com/?cid=6679789355287497544&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -686,23 +679,22 @@
    "outcome": null,
    "phone": "(602) 476-9321",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 355,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://goinggreenhouse.com/?utm_source=google+&utm_medium=gbp"
   },
   "ChIJNceoGHtNKocRFzi8HHXneuM": {
    "address": "3820 E Main St #5, Mesa, AZ 85205, USA",
    "contacted": null,
-   "dead": true,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJNceoGHtNKocRFzi8HHXneuM",
    "maps": "https://maps.google.com/?cid=16391668283947628567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -710,15 +702,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 500-9325",
-   "problems": [
-    "site did not load"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.8,
    "reviews": 454,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://www.zebracleaning.com/"
   },
@@ -743,8 +733,10 @@
   "ChIJQ3rl9PCpK4cR3GdUnMHDAfA": {
    "address": "218 W Hampton Ave, Mesa, AZ 85210, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "info@starrcleaningaz.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJQ3rl9PCpK4cR3GdUnMHDAfA",
    "maps": "https://maps.google.com/?cid=17294319280398297052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -752,22 +744,19 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 779-3029",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 2746,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://starrcleaningaz.com/"
   },
   "ChIJS-i8WGyvaE4R6GpCKiknnaI": {
    "address": "1310 E Southern Ave Ste 770, Mesa, AZ 85204, USA",
    "contacted": null,
-   "dead": true,
    "emails": [],
    "fetched": false,
    "found": "2026-12-03",
@@ -778,14 +767,14 @@
    "outcome": null,
    "phone": "(520) 251-9530",
    "problems": [
-    "site did not load"
+    "could not check (Too Many Requests)"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 5,
    "reviews": 12,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": "C",
    "type": "Services",
    "website": "http://cactushousecleaning.com/"
   },
@@ -829,7 +818,7 @@
    "address": "202 N Lindsay Rd Ste 105, Mesa, AZ 85213, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJTTdK9TsHK4cRRsnfI6a5G6E",
    "maps": "https://maps.google.com/?cid=11609076587695163718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -838,22 +827,24 @@
    "outcome": null,
    "phone": "(480) 253-9299",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 5,
    "reviews": 38,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.dm-az.com/"
   },
   "ChIJUTDznn6uK4cRg7Jm-KWAhYI": {
    "address": "316 N 89th Pl, Mesa, AZ 85207, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "info@maidscleaningmore.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJUTDznn6uK4cRg7Jm-KWAhYI",
    "maps": "https://maps.google.com/?cid=9405064847158588035&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -861,23 +852,23 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 450-1338",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.6,
    "reviews": 229,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://maidscleaningmore.com/"
   },
   "ChIJUY1ogwYHK4cRo7MAh0WRuU8": {
    "address": "1921 S Alma School Rd Ste 214 Office G, Mesa, AZ 85210, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "loadithelp@gmail.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJUY1ogwYHK4cRo7MAh0WRuU8",
    "maps": "https://maps.google.com/?cid=5744782527491519395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -886,14 +877,14 @@
    "outcome": null,
    "phone": "(480) 470-8646",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 5,
    "reviews": 14,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://loaditjunk.com/hoarding-cleanup-location-in-mesa-az/"
   },
@@ -946,7 +937,7 @@
    "outcome": null,
    "phone": "(602) 835-1386",
    "problems": [
-    "could not check (network blocked)"
+    "could not check (Too Many Requests)"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
@@ -960,9 +951,10 @@
   "ChIJXWhqYNcEEkARjyLRUhHJezQ": {
    "address": "225 E Main St, Mesa, AZ 85201, USA",
    "contacted": null,
-   "dead": true,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "clean@360cleanit.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJXWhqYNcEEkARjyLRUhHJezQ",
    "maps": "https://maps.google.com/?cid=3781837388348727951&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -970,23 +962,23 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 256-9793",
-   "problems": [
-    "site did not load"
-   ],
+   "problems": [],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.7,
    "reviews": 46,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://360cleanit.com/"
   },
   "ChIJZ66p2tffUYgRdbkllOUOliE": {
    "address": "1660 N Rosemont, Mesa, AZ 85205, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "info@elitemaidshousecleaning.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJZ66p2tffUYgRdbkllOUOliE",
    "maps": "https://maps.google.com/?cid=2420138228954020213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -995,14 +987,14 @@
    "outcome": null,
    "phone": "(480) 405-1590",
    "problems": [
-    "could not check (network blocked)"
+    "looks outdated (copyright 2023)"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 5,
    "reviews": 111,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": "B",
    "type": "Services",
    "website": "https://elitemaidshousecleaning.com/mesa"
   },
@@ -1010,7 +1002,7 @@
    "address": "1974 E Aloe Pl, Chandler, AZ 85286, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ_____--qK4cR6i0B1ZiRWrY",
    "maps": "https://maps.google.com/?cid=13139974948401524202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1018,15 +1010,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(602) 499-3359",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Chandler, AZ",
    "rating": 5,
    "reviews": 62,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://aspotlesshouseaz.com/"
   },
@@ -1034,7 +1024,7 @@
    "address": "1 West Campbell Ave #2058, Phoenix, AZ 85013, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJ_____xgSK4cR_RbF3NZXVgM",
    "maps": "https://maps.google.com/?cid=240476210449422077&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1043,14 +1033,14 @@
    "outcome": null,
    "phone": "(602) 858-5357",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.8,
    "reviews": 821,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://tidycasa.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-phoenix"
   },
@@ -1076,7 +1066,7 @@
    "address": "890 W Elliot Rd Ste 101-120, Gilbert, AZ 85233, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJb2zYAKepK4cRbpqVTACkuQ8",
    "maps": "https://maps.google.com/?cid=1133117102452218478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1085,22 +1075,24 @@
    "outcome": null,
    "phone": "(480) 351-4493",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 5,
    "reviews": 61,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://gilberthousecleaning.com/"
   },
   "ChIJbWwKeG2pK4cRECt6KPwNMTI": {
    "address": "901 S Country Club Dr #2114, Mesa, AZ 85210, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "info@riverviewcleanings.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJbWwKeG2pK4cRECt6KPwNMTI",
    "maps": "https://maps.google.com/?cid=3616687352417233680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1109,14 +1101,14 @@
    "outcome": null,
    "phone": "(480) 612-5636",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.9,
    "reviews": 42,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.riverviewcleanings.com/"
   },
@@ -1160,9 +1152,8 @@
   "ChIJdd1YdlmvK4cR7yDNSKrqK8A": {
    "address": "916 E Baseline Rd STE123, Mesa, AZ 85204, USA",
    "contacted": null,
-   "dead": true,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJdd1YdlmvK4cR7yDNSKrqK8A",
    "maps": "https://maps.google.com/?cid=13847419496367464687&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1171,22 +1162,24 @@
    "outcome": null,
    "phone": "(480) 807-4306",
    "problems": [
-    "site did not load"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.8,
    "reviews": 562,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://www.heavenlyscentpros.com/"
   },
   "ChIJeWSOQaenK4cR8qvNBUcmsLE": {
    "address": "1135 E 7th St, Mesa, AZ 85203, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "topprioritycleaning21@gmail.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJeWSOQaenK4cR8qvNBUcmsLE",
    "maps": "https://maps.google.com/?cid=12803775827096218610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1194,23 +1187,23 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 289-0076",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Mesa, AZ",
    "rating": 5,
    "reviews": 47,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.topprioritycleaningaz.com/"
   },
   "ChIJf3jwYCZCK4cRulZ1sHqbQuo": {
    "address": "9516 W Peoria Ave #1, Peoria, AZ 85345, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "email@bookdirtbusters.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJf3jwYCZCK4cRulZ1sHqbQuo",
    "maps": "https://maps.google.com/?cid=16880225304586835642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1219,14 +1212,14 @@
    "outcome": null,
    "phone": "(623) 227-0149",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.8,
    "reviews": 1155,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://bookdirtbusters.com/?utm_source=gmb"
   },
@@ -1261,7 +1254,7 @@
    "outcome": null,
    "phone": "(480) 764-3796",
    "problems": [
-    "could not check (network blocked)"
+    "could not check (Too Many Requests)"
    ],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.9,
@@ -1294,7 +1287,7 @@
    "address": "15825 S 46th St. Ste 124, Phoenix, AZ 85048, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJidbu4uEFK4cRt4CsGi_b9dI",
    "maps": "https://maps.google.com/?cid=15201297112616435895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1303,23 +1296,22 @@
    "outcome": null,
    "phone": "(480) 400-4490",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Chandler, AZ",
    "rating": 5,
    "reviews": 29,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://agaveclean.com/?utm_source=gbp"
   },
   "ChIJj1EHfWKuK4cR8xPPcbDh5Qg": {
    "address": "5235 E Southern Ave Ste. 106-181, Mesa, AZ 85206, USA",
    "contacted": null,
-   "dead": true,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJj1EHfWKuK4cR8xPPcbDh5Qg",
    "maps": "https://maps.google.com/?cid=641166669910053875&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1327,23 +1319,23 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 980-4204",
-   "problems": [
-    "site did not load"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.8,
    "reviews": 122,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://www.simplyhousekeepingaz.com/"
   },
   "ChIJjVFayjkMK4cRBIAocenN_5U": {
    "address": "2942 N 24th St Ste 114-736, Phoenix, AZ 85016, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "contact@queenofmaids.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJjVFayjkMK4cRBIAocenN_5U",
    "maps": "https://maps.google.com/?cid=10808584033222033412&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1352,22 +1344,24 @@
    "outcome": null,
    "phone": "(480) 267-9236",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.8,
    "reviews": 544,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.queenofmaids.com/house-cleaning/phoenix?utm_source=gmb&utm_medium=organic&utm_campaign=phoenix_az"
   },
   "ChIJkWU4gG6rK4cR9xEQoIjsqQM": {
    "address": "4450 S Gilbert Rd, Chandler, AZ 85249, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "evercleanhouseclean@gmail.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJkWU4gG6rK4cR9xEQoIjsqQM",
    "maps": "https://maps.google.com/?cid=264002124722999799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1376,23 +1370,22 @@
    "outcome": null,
    "phone": "(602) 902-0640",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Chandler, AZ",
    "rating": 5,
    "reviews": 166,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://evercleanhouse.net/"
   },
   "ChIJpU-378cIK4cRYJPllbY_388": {
    "address": "2121 S Mill Ave #218, Tempe, AZ 85282, USA",
    "contacted": null,
-   "dead": true,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJpU-378cIK4cRYJPllbY_388",
    "maps": "https://maps.google.com/?cid=14978760939089007456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1401,14 +1394,14 @@
    "outcome": null,
    "phone": "(480) 825-8602",
    "problems": [
-    "site did not load"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.6,
    "reviews": 833,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://www.housecleaningbycarole.com/"
   },
@@ -1434,7 +1427,7 @@
    "address": "4930 E Main St Unit 17, Mesa, AZ 85205, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJpa4mOXuvK4cRcgNivaVAu_g",
    "maps": "https://maps.google.com/?cid=17922990222642119538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1442,15 +1435,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 924-2096",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.7,
    "reviews": 163,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://carnationhomecleaninginc.com/"
   },
@@ -1458,7 +1449,7 @@
    "address": "4612 S Carmine Ln, Mesa, AZ 85212, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJpwNl6xSzK4cRytmbEUVIdt4",
    "maps": "https://maps.google.com/?cid=16030079385157229002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1466,15 +1457,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(833) 425-3261",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.9,
    "reviews": 169,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://leblanccleaning.com/?utm_source=gmb&utm_medium=organic&utm_campaign=lc"
   },
@@ -1500,7 +1489,7 @@
    "address": "1525 S Higley Rd Ste 104-C, Gilbert, AZ 85296, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJr3XuBxKtK4cRpAnJY57FQvI",
    "maps": "https://maps.google.com/?cid=17456732389711088036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1508,23 +1497,23 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 750-7559",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 5,
    "reviews": 71,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://starrcleaningaz.com/tile-grout-cleaning-gilbert-az/"
   },
   "ChIJr60MrDswyA8RiyT-5tZhhu8": {
    "address": "340 W University Dr #9, Mesa, AZ 85201, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "hello@citytocityhomecleaningllc.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJr60MrDswyA8RiyT-5tZhhu8",
    "maps": "https://maps.google.com/?cid=17259590197570315403&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1533,23 +1522,24 @@
    "outcome": null,
    "phone": "(602) 905-4284",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 5,
    "reviews": 40,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.citytocityhomecleaningllc.com/"
   },
   "ChIJrf7MxNNJKocRQIalgCxQMxw": {
    "address": "270 E Hunt Hwy, San Tan Valley, AZ 85143, USA",
    "contacted": null,
-   "dead": true,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "bellashomecleaning@yahoo.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJrf7MxNNJKocRQIalgCxQMxw",
    "maps": "https://maps.google.com/?cid=2032056008941340224&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1557,23 +1547,24 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(480) 289-8966",
-   "problems": [
-    "site did not load"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 179,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "A",
+   "tier": null,
    "type": "Services",
    "website": "http://bellashomecleaning.com/"
   },
   "ChIJsTORTh0IK4cREedVaiA8XbQ": {
    "address": "1431 W Harvard Ave, Gilbert, AZ 85233, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "asheville-email@zerorez.com",
+    "southernmn@zerorez.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJsTORTh0IK4cREedVaiA8XbQ",
    "maps": "https://maps.google.com/?cid=12996610209581754129&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1582,22 +1573,24 @@
    "outcome": null,
    "phone": "(480) 507-2419",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 25446,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.zerorez.com/phoenix/gilbert?utm_source=google&utm_medium=organic&utm_campaign=gbp_gilbert"
   },
   "ChIJsXiWBRimK4cRXTHem70FXB0": {
    "address": "2260 E University Dr, Mesa, AZ 85213, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "info@keeperscleanaz.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJsXiWBRimK4cRXTHem70FXB0",
    "maps": "https://maps.google.com/?cid=2115572236879278429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1606,14 +1599,14 @@
    "outcome": null,
    "phone": "(480) 428-2662",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.8,
    "reviews": 154,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.keeperscleanusa.com/"
   },
@@ -1621,7 +1614,7 @@
    "address": "1501 E Baseline Rd Ste 110, Gilbert, AZ 85233, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJt7leN2quK4cRLnuGluIYMe8",
    "maps": "https://maps.google.com/?cid=17235584610390670126&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1630,14 +1623,14 @@
    "outcome": null,
    "phone": "(480) 405-3301",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.8,
    "reviews": 507,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://www.beehivecleaning.com/"
   },
@@ -1645,7 +1638,7 @@
    "address": "606 N Stapley Dr, Mesa, AZ 85203, USA",
    "contacted": null,
    "emails": [],
-   "fetched": false,
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJtVNQJSOnK4cRIZ3W-3ZyxJE",
    "maps": "https://maps.google.com/?cid=10503646086291692833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1654,22 +1647,24 @@
    "outcome": null,
    "phone": "(480) 847-1797",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.9,
    "reviews": 51,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://twomaidsandamop.com/mesa/"
   },
   "ChIJu294HIenK4cRTACfeJEmGsI": {
    "address": "1725 E University Dr, Mesa, AZ 85203, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "maria@mariaprofessionalcleaning.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJu294HIenK4cRTACfeJEmGsI",
    "maps": "https://maps.google.com/?cid=13986533998988296268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1677,15 +1672,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(602) 696-5910",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Mesa, AZ",
    "rating": 4.7,
    "reviews": 115,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://mariaprofessionalcleaning.com/"
   },
@@ -1720,7 +1713,7 @@
    "outcome": null,
    "phone": "(480) 685-5598",
    "problems": [
-    "could not check (network blocked)"
+    "could not check (Forbidden)"
    ],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.7,
@@ -1734,8 +1727,10 @@
   "ChIJxbybMsFFK4cR6Z0sS6GA5fg": {
    "address": "9034 N 23rd Ave Office 2, Phoenix, AZ 85021, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "info@crisscleaningservicesllc.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJxbybMsFFK4cR6Z0sS6GA5fg",
    "maps": "https://maps.google.com/?cid=17934882521312173545&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1744,22 +1739,24 @@
    "outcome": null,
    "phone": "(602) 574-3916",
    "problems": [
-    "could not check (network blocked)"
+    "no quote or booking form"
    ],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.6,
    "reviews": 483,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://crisscleaningservicesllc.com/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile"
   },
   "ChIJy-UgNsTLK4cRNiAF-xvRKZo": {
    "address": "25 S Arizona Pl, Chandler, AZ 85225, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "info@elitemaidshousecleaning.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJy-UgNsTLK4cRNiAF-xvRKZo",
    "maps": "https://maps.google.com/?cid=11108639873991778358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1768,22 +1765,24 @@
    "outcome": null,
    "phone": "(480) 725-0666",
    "problems": [
-    "could not check (network blocked)"
+    "looks outdated (copyright 2023)"
    ],
    "query": "house cleaning in Chandler, AZ",
    "rating": 4.7,
    "reviews": 48,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": "B",
    "type": "Services",
    "website": "https://elitemaidshousecleaning.com/chandler"
   },
   "ChIJz2LLr5axK4cRP3nEA9RcsG4": {
    "address": "2454 S Bernard, Mesa, AZ 85209, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "support@house-cleaning-solutions.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJz2LLr5axK4cRP3nEA9RcsG4",
    "maps": "https://maps.google.com/?cid=7975977005739178303&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1791,23 +1790,23 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(602) 617-9951",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 138,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://housecleaningsolutions.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing"
   },
   "ChIJzSeJsQSzok0RuSoZMuogSHw": {
    "address": "3550 N Goldwater Blvd #1137, Scottsdale, AZ 85251, USA",
    "contacted": null,
-   "emails": [],
-   "fetched": false,
+   "emails": [
+    "hello@eastvalleymaids.com"
+   ],
+   "fetched": true,
    "found": "2026-12-03",
    "id": "ChIJzSeJsQSzok0RuSoZMuogSHw",
    "maps": "https://maps.google.com/?cid=8955444049261177529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1815,15 +1814,13 @@
    "niche": "house cleaning",
    "outcome": null,
    "phone": "(623) 777-6465",
-   "problems": [
-    "could not check (network blocked)"
-   ],
+   "problems": [],
    "query": "house cleaning in Gilbert, AZ",
    "rating": 4.9,
    "reviews": 222,
    "site_kind": "site",
    "status": "OPERATIONAL",
-   "tier": "C",
+   "tier": null,
    "type": "Services",
    "website": "https://eastvalleymaids.com/"
   },
