@@ -27,6 +27,11 @@ Would a busy pool guy reading this on his phone between jobs think a real neighb
 - Prices in the first message.
 - Two messages in the same batch with the same opening line or structure. Vary them.
 
+## Ads and lead generation
+- Never in the first message. The first message is only about the website.
+- Bring it up once they've replied with interest, in one plain line, e.g. "Once the site's live I can also run Google ads or get you showing up when people search 'carpet cleaning Chandler', if you want more calls."
+- Only offer what will really be delivered. Never promise a number of leads, calls or rankings.
+
 ## Shape (vary it, don't copy it)
 Text, no website:
 > Hi Rene, this is [Name], I build websites for local businesses here in Gilbert. You've got a perfect 5.0 on Google but nowhere for people to land when they search you. I put together a site for you with your reviews on it. Want me to text you the link?
