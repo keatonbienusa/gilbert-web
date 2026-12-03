@@ -1,0 +1,18 @@
+{
+  "cities": ["Gilbert, AZ", "Chandler, AZ", "Mesa, AZ", "Queen Creek, AZ", "San Tan Valley, AZ"],
+  "niches": [
+    "house cleaning",
+    "carpet cleaning",
+    "pool service",
+    "landscaping",
+    "handyman",
+    "pressure washing",
+    "mobile auto detailing",
+    "window cleaning"
+  ],
+  "searches_per_run": 10,
+  "pages_per_search": 3,
+  "min_reviews": 8,
+  "min_rating": 4.3,
+  "research_after_days": 45
+}

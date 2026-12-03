@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rene Home Cleaning Services | Chandler & Gilbert, AZ</title>
+<meta name="description" content="Rene Home Cleaning Services: 5.0-star house cleaning, deep cleaning, move-out cleaning and carpet steam cleaning in Chandler and Gilbert, AZ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, premium, trustworthy; short sentences, the customers' own words do the selling.
+   IDEA: a freshly cleaned room: white space, light, one crisp blue, glass-like cards catching the light.
+   PICTURE: floating glass cards (rating, crew, a real review) drifting at different speeds as you scroll.
+   COLOUR and TYPE: white and near-black, clean blue accent; the reviews band dims to deep ink like evening light. Plus Jakarta Sans + Inter.
+   LAYOUT: glass nav, split hero, proof strip, services grid, the Rene standard, dark reviews wall, quote form, footer. */
+:root{--bg:#ffffff;--ink:#0d1420;--soft:#5b6576;--line:#e6eaf0;--card:#ffffff;--tint:#f3f6fb;
+--blue:#1f5cff;--blue2:#e8efff;--star:#ffb21e;--r:22px;--edge:calc(max(0px,(100vw - 1200px)/2) + max(5vw,20px));color-scheme:light}
+html[data-tone=dark]{--bg:#0b111c;--ink:#eef2f8;--soft:#93a0b4;--line:#1f2a3b;--card:#121a28;--tint:#101826}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;
+transition:background-color .7s ease,color .7s ease;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.025em;line-height:1.04;text-wrap:balance;margin:0 0 .45em}
+h1{font-size:clamp(42px,6.4vw,78px);font-weight:800}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+p{margin:0 0 1em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,20px)}
+section{padding:clamp(72px,10vw,140px) 0}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--soft);max-width:54ch;transition:color .7s}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--blue);background:var(--blue2);padding:7px 14px;border-radius:999px;margin-bottom:22px}
+html[data-tone=dark] .kicker{background:#16244a;color:#9db8ff}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .4s,box-shadow .4s,padding .4s;padding:18px 0}
+header.scrolled{background:rgba(255,255,255,.78);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);box-shadow:0 1px 0 rgba(13,20,32,.06);padding:10px 0}
+html[data-tone=dark] header.scrolled{background:rgba(11,17,28,.75);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.nav{display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em;margin-right:auto}
+.logo i{width:34px;height:34px;border-radius:11px;background:var(--blue);display:grid;place-items:center;color:#fff;font-style:normal;font-size:17px}
+.links{display:flex;gap:26px;font-weight:500;font-size:15px;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px Inter,sans-serif;border:0;cursor:pointer;white-space:nowrap;transition:transform .25s ease,box-shadow .25s ease,background-color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--blue);color:#fff;box-shadow:0 10px 30px -10px rgba(31,92,255,.65)}
+.btn.pri:hover{box-shadow:0 16px 36px -10px rgba(31,92,255,.75)}
+.btn.sec{background:var(--tint);color:var(--ink)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip input:focus-visible+span,.arrows button:focus-visible{outline:3px solid #8fb0ff;outline-offset:3px}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding-top:120px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-220px;border-radius:50%;background:radial-gradient(closest-side,#dfe8ff,rgba(223,232,255,0));z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;width:100%}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 34px}
+.proof{display:flex;align-items:center;gap:14px;font-size:15px;color:var(--soft)}
+.stars{color:var(--star);letter-spacing:2px;font-size:17px}
+.stage{position:relative;height:540px}
+.glass{position:absolute;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);
+border-radius:var(--r);box-shadow:0 30px 60px -24px rgba(16,32,80,.28),0 2px 6px rgba(16,32,80,.05);padding:22px;will-change:transform}
+.g1{left:4%;top:4%;width:62%}
+.g2{right:0;top:34%;width:58%}
+.g3{left:10%;bottom:2%;width:56%}
+.big{font:800 64px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em}
+.muted{color:var(--soft);font-size:15px}
+.bar{height:8px;border-radius:9px;background:var(--blue2);margin-top:14px;overflow:hidden}.bar b{display:block;height:100%;width:100%;background:var(--blue);border-radius:9px}
+.crew{display:flex;margin:6px 0 10px}.crew span{width:40px;height:40px;border-radius:50%;border:3px solid #fff;margin-left:-10px;display:grid;place-items:center;font-weight:700;font-size:14px;color:#fff}
+.crew span:first-child{margin-left:0}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,#cfdcff 45%,rgba(160,185,255,.25) 70%);opacity:.9;will-change:transform}
+
+/* strip */
+.strip{padding:0 0 clamp(40px,6vw,80px)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:28px 22px;border-left:1px solid var(--line)}.stats div:first-child{border-left:0}
+.stats b{display:block;font:800 clamp(30px,3.6vw,44px)/1.05 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.stats span{color:var(--soft);font-size:15px}
+
+/* services */
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.head p{margin:0}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.s{background:var(--tint);border-radius:var(--r);padding:30px;transition:transform .35s ease,background-color .35s,box-shadow .35s}
+.s:hover{transform:translateY(-6px);background:#fff;box-shadow:0 26px 50px -26px rgba(16,32,80,.3)}
+.ic{width:48px;height:48px;border-radius:14px;background:#fff;display:grid;place-items:center;margin-bottom:22px;box-shadow:0 4px 14px -6px rgba(16,32,80,.25)}
+.ic svg{width:24px;height:24px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.s p{color:var(--soft);font-size:16px;margin:0}
+
+/* standard */
+.std .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,100px);align-items:center}
+.quoteblock{font:700 clamp(26px,3vw,38px)/1.22 "Plus Jakarta Sans",sans-serif;letter-spacing:-.02em;margin:0 0 22px}
+.quoteblock span{color:var(--blue)}
+.list{display:grid;gap:4px;margin:0;padding:0;list-style:none}
+.list li{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border-bottom:0}
+.list b{font:700 18px "Plus Jakarta Sans",sans-serif;display:block;margin-bottom:2px}
+.list p{margin:0;color:var(--soft);font-size:16px}
+.num{flex:none;width:36px;height:36px;border-radius:50%;background:var(--blue2);color:var(--blue);display:grid;place-items:center}
+.num svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+/* reviews */
+#reviews .head{margin-bottom:36px}
+.score{display:flex;align-items:center;gap:18px}
+.score .big{font-size:72px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--edge) 28px;scroll-padding-inline:var(--edge);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rv{flex:0 0 min(400px,84vw);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;transition:background-color .7s,border-color .7s,transform .35s}
+.rv:hover{transform:translateY(-4px)}
+.rv q{display:block;font-size:18px;line-height:1.55;margin:16px 0 26px;quotes:none;flex:1}
+.who{display:flex;align-items:center;gap:12px;font-size:15px}
+.who i{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;color:#fff;flex:none}
+.who small{display:block;color:var(--soft);font-size:13px}
+.g{margin-left:auto;font-size:13px;color:var(--soft);white-space:nowrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:20px;transition:background-color .3s,border-color .7s,color .7s}
+.arrows button:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.allrev{margin-top:8px;font-weight:600;color:#9db8ff;display:inline-block}
+
+/* quote */
+.q .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,90px);align-items:start}
+.steps{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:18px}
+.steps li{display:flex;gap:14px;align-items:baseline;color:var(--soft)}
+.steps b{color:var(--ink);font-weight:600}
+.steps span{flex:none;font:700 14px "Plus Jakarta Sans",sans-serif;color:var(--blue);background:var(--blue2);border-radius:8px;padding:2px 9px}
+form{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3.4vw,40px);box-shadow:0 40px 80px -40px rgba(16,32,80,.3);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.full{grid-column:1/-1}
+label,.lab{display:grid;gap:8px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;min-height:52px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--tint);color:var(--ink);width:100%;transition:border-color .2s,background-color .2s}
+textarea{padding:14px 16px;min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-weight:500;font-size:15px;cursor:pointer;transition:all .2s}
+.chip input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+.msg{grid-column:1/-1;border-radius:14px;padding:14px 16px;display:none;font-size:15px}
+.msg.err{display:block;background:#fff0f0;color:#8a1c1c}.msg.ok{display:block;background:#eaf7ef;color:#14532d}
+
+footer{border-top:1px solid var(--line);padding:44px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center;color:var(--soft);font-size:15px}
+
+/* scroll reveal */
+.rev{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rev.in{opacity:1;transform:none}
+.mob{display:none}
+@media (max-width:980px){.links{display:none}.hero .wrap,.std .wrap,.q .wrap{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.stage{height:470px;max-width:560px}}
+@media (max-width:640px){
+  .svc,.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.svc{grid-template-columns:minmax(0,1fr)}
+  .stats div:nth-child(3){border-left:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .stage{height:420px}.g1{width:78%}.g2{width:72%}.g3{width:74%;left:0}.big{font-size:52px}
+  form{grid-template-columns:minmax(0,1fr)}
+  .nav .btn{display:none}
+  .mob{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;gap:10px;transform:translateY(120%);transition:transform .4s ease}
+  .mob.on{transform:none}.mob .btn{flex:1;box-shadow:0 12px 30px -8px rgba(13,20,32,.45)}
+  .mob .sec{background:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.rev{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hdr"><div class="wrap nav">
+  <a class="logo" href="#top"><i>R</i>Rene Home Cleaning</a>
+  <nav class="links"><a href="#services">Services</a><a href="#standard">Why Rene</a><a href="#reviews">Reviews</a><a href="#quote">Free quote</a></nav>
+  <a class="btn pri sm tel" href="#">Call Rene</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="kicker rev"><span class="stars" style="font-size:13px">★★★★★</span> 5.0 on Google · Chandler &amp; Gilbert</div>
+    <h1 class="rev" style="--d:.08s">Come home to a house that <em>shines.</em></h1>
+    <p class="lede rev" style="--d:.16s">Detailed, trustworthy home cleaning from Rene and his trained crews. No streaks, nothing missed, and a home that smells amazing.</p>
+    <div class="cta rev" style="--d:.24s"><a class="btn pri" href="#quote">Get a free quote →</a><a class="btn sec tel" href="#">Call Rene</a></div>
+    <div class="proof rev" style="--d:.32s"><span class="stars">★★★★★</span><span>Families who have kept Rene for 5+ years</span></div>
+  </div>
+
+  <div class="stage" aria-hidden="true">
+    <div class="orb" data-speed="-.25" style="width:130px;height:130px;right:6%;top:2%"></div>
+    <div class="orb" data-speed=".35" style="width:70px;height:70px;left:-2%;top:52%"></div>
+    <div class="orb" data-speed="-.4" style="width:44px;height:44px;right:30%;bottom:6%"></div>
+    <div class="glass g1" data-speed="-.12">
+      <div class="muted">Google rating</div>
+      <div style="display:flex;align-items:baseline;gap:12px"><span class="big">5.0</span><span class="stars">★★★★★</span></div>
+      <div class="bar"><b></b></div>
+      <div class="muted" style="margin-top:10px">Every review is five stars</div>
+    </div>
+    <div class="glass g2" data-speed=".1">
+      <div class="crew"><span style="background:#1f5cff">R</span><span style="background:#13b5a0">+</span><span style="background:#ff8a3d">+</span></div>
+      <b style="font-family:'Plus Jakarta Sans';font-size:18px">Teams of 2–3</b>
+      <div class="muted">Each crew trained personally by Rene</div>
+    </div>
+    <div class="glass g3" data-speed=".22">
+      <span class="stars" style="font-size:14px">★★★★★</span>
+      <div style="margin:8px 0 10px;font-size:16px;line-height:1.5">“My house is spotless and smells amazing.”</div>
+      <div class="muted">Elizabeth H. · Google review</div>
+    </div>
+  </div>
+</div></section>
+
+<div class="strip"><div class="wrap">
+  <div class="stats">
+    <div class="rev"><b data-count="5.0" data-dec="1">5.0</b><span>Google rating</span></div>
+    <div class="rev" style="--d:.08s"><b data-count="16">16</b><span>five-star reviews</span></div>
+    <div class="rev" style="--d:.16s"><b>5+ yrs</b><span>with the same families</span></div>
+    <div class="rev" style="--d:.24s"><b>2–3</b><span>pros on every team</span></div>
+  </div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="head">
+    <div><div class="kicker rev">Services</div><h2 class="rev" style="--d:.06s">Everything your home needs,<br>done properly.</h2></div>
+    <p class="lede rev" style="--d:.12s">From weekly upkeep to the deep clean that gets your deposit back.</p>
+  </div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section id="standard" class="std" style="background:var(--tint)"><div class="wrap">
+  <div>
+    <div class="kicker rev">The Rene standard</div>
+    <p class="quoteblock rev" style="--d:.06s">“Their mindset is to care about the property of our clients. <span>The golden rule.</span>”</p>
+    <p class="muted rev" style="--d:.12s">Rene Iturbe, owner. Rene trains every team himself and checks in on the work personally.</p>
+  </div>
+  <ul class="list" id="why"></ul>
+</div></section>
+
+<section id="reviews">
+  <div class="wrap head">
+    <div>
+      <div class="kicker rev">Reviews</div>
+      <h2 class="rev" style="--d:.06s">Don't take our word for it.</h2>
+      <div class="score rev" style="--d:.12s"><span class="big">5.0</span><div><div class="stars">★★★★★</div><div class="muted">16 reviews on Google</div></div></div>
+    </div>
+    <div class="arrows rev"><button type="button" id="prev" aria-label="Previous reviews">←</button><button type="button" id="next" aria-label="Next reviews">→</button></div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Customer reviews"></div>
+  <div class="wrap"><a class="allrev" href="https://www.google.com/search?q=Rene+Home+Cleaning+Services+reviews">Read all reviews on Google →</a></div>
+</section>
+
+<section id="quote" class="q"><div class="wrap">
+  <div>
+    <div class="kicker rev">Free quote</div>
+    <h2 class="rev" style="--d:.06s">Your spotless home starts here.</h2>
+    <p class="lede rev" style="--d:.12s">Tell us a little about your home and Rene will get back to you with a quote, often the same day.</p>
+    <ol class="steps">
+      <li class="rev" style="--d:.16s"><span>1</span><div><b>Send your request.</b> It takes about a minute.</div></li>
+      <li class="rev" style="--d:.22s"><span>2</span><div><b>Rene confirms your quote</b> and a time that works for you.</div></li>
+      <li class="rev" style="--d:.28s"><span>3</span><div><b>Come home to a clean house.</b> That's it.</div></li>
+    </ol>
+  </div>
+  <form id="f" class="rev" style="--d:.1s" novalidate>
+    <div class="lab full">What do you need?<div class="chips" id="chips"></div></div>
+    <label>Bedrooms<select id="beds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5+</option></select></label>
+    <label>Bathrooms<select id="baths"><option>1</option><option selected>2</option><option>3</option><option>4+</option></select></label>
+    <label class="full">How often?<select id="freq"><option>Just once</option><option>Weekly</option><option>Every 2 weeks</option><option>Monthly</option></select></label>
+    <label>Name<input id="name" autocomplete="name"></label>
+    <label>Phone<input id="phone" type="tel" autocomplete="tel"></label>
+    <label class="full"><span>Anything we should know? <span class="muted" style="font-weight:400">(optional)</span></span><textarea id="notes" placeholder="Pets, problem areas, preferred days…"></textarea></label>
+    <button class="btn pri full" type="submit">Request my free quote</button>
+    <div class="msg" id="msg" role="status"></div>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo" href="#top"><i>R</i>Rene Home Cleaning Services</a>
+  <span>Serving Chandler &amp; Gilbert, Arizona</span>
+  <a class="tel" href="#" style="font-weight:600;color:var(--ink)">(480) 330-5045</a>
+</div></footer>
+
+<div class="mob" id="mob"><a class="btn sec tel" href="#">Call</a><a class="btn pri" href="#quote">Free quote</a></div>
+
+<script>
+{
+// ===== Business details: fill in from the client =====
+const PHONE = "4803305045";
+
+const ico={
+ home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+ spark:'<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/>',
+ box:'<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',
+ drop:'<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
+ key:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ check:'<path d="M5 12l5 5 9-10"/>'
+};
+const SVC=[
+ ["home","Recurring cleaning","Weekly, every two weeks or monthly. The same careful crew, so your home stays effortlessly clean."],
+ ["spark","Deep cleaning","The top-to-bottom reset: every surface, corner and fixture, with no streaks left behind."],
+ ["box","Move-out cleaning","Impeccable empty-home cleans that help you get your full deposit back."],
+ ["drop","Carpet & rug steam cleaning","Shampoo and steam cleaning for carpets and area rugs, with odor removal."],
+ ["key","Rental properties","Deep cleans and turnovers for rental homes, handled reliably even when you're not there."],
+ ["clock","Short-notice cleans","In a bind? Rene's team can often step in quickly and take it off your plate."]
+];
+const WHY=[
+ ["Trustworthy crews","Clients hand over their keys and leave their dogs home with the team, for years."],
+ ["Detail you can see","No streaks, everything put back in place, and a home that smells amazing."],
+ ["Fast and efficient","Teams of 2–3 work quickly, which keeps your price reasonable."],
+ ["Carpets included","Rene's team also shampoos and steam cleans, so you don't need a second company."]
+];
+const REV=[
+ ["Tami M.","4 years ago","Rene and his crew have been such a blessing to our family. Providing the best most detail house cleaning I've ever had, they even clean carpets!! They are quick and efficient and extremely thorough."],
+ ["Elizabeth H.","5 years ago","Rene Home Cleaning Services did an excellent job cleaning our house. They take so much pride of their job! Never leave any streaks behind. My house is spotless and smells amazing. Plus, the price charge is very reasonable."],
+ ["Holly H.","4 years ago","I needed cleaning services on short notice and Rene was my angel. He and his crew showed up and took over my situation. In the first five minutes I knew I could just go into my office and let them do their thing."],
+ ["Moira L.","6 years ago","Rene has been cleaning our home regularly for over 4 years. He and his team are efficient, trustworthy, reliable and they do an excellent job with great attention to detail."],
+ ["Jennifer R.","6 years ago","Rene and his team are professional and pay attention to details. They are trustworthy and kind. I received my full deposit back when I moved out because of Rene and his team and their impeccable cleaning."],
+ ["Kelli M.","6 years ago","Rene and his team have been cleaning my house for 4 and 1/2 years! They are the absolute best!!!!! They are very affordable, they clean wonderfully and they love my dog who is often home with them when they come."],
+ ["Angel M.","6 years ago","Been using RHC for 5+ years and has never disappointed. Trustworthy, efficient and clean. Great company and staff, would highly recommend."],
+ ["Lucia J.","6 years ago","They did everything plus they did my carpet and removed odors and looks great. Try them you will love it honest people very professional."],
+ ["Trey S.","6 years ago","My house shines and is spotless when Rene comes. Everything is perfectly put back together. I highly recommend him."],
+ ["Diem T.","5 years ago","The best responding! Absolutely one of the most amazing cleaning services in Chandler Gilbert!"],
+ ["Joe K.","5 years ago","We've used Rene for years and he does an amazing job!"]
+];
+const COL=["#1f5cff","#13a58f","#ff7a3d","#8b5cf6","#e2457a","#0ea5e9"];
+const $=id=>document.getElementById(id);
+const svg=k=>`<svg viewBox="0 0 24 24">${ico[k]}</svg>`;
+
+$("svc").innerHTML=SVC.map(([k,t,d],i)=>`<div class="s rev" style="--d:${(i%3)*.08}s"><div class="ic">${svg(k)}</div><h3>${t}</h3><p>${d}</p></div>`).join("");
+$("why").innerHTML=WHY.map(([t,d],i)=>`<li class="rev" style="--d:${i*.08}s"><span class="num">${svg("check")}</span><div><b>${t}</b><p>${d}</p></div></li>`).join("");
+$("rail").innerHTML=REV.map(([n,w,t],i)=>`<article class="rv"><span class="stars">★★★★★</span><q>${t}</q><div class="who"><i style="background:${COL[i%COL.length]}">${n[0]}</i><div>${n}<small>${w}</small></div><span class="g">Google</span></div></article>`).join("");
+$("chips").innerHTML=["Recurring cleaning","Deep clean","Move-out","Carpet / rugs","Rental property"].map((c,i)=>`<label class="chip"><input type="checkbox" value="${c}" ${i==0?"checked":""}><span>${c}</span></label>`).join("");
+
+// phone links
+document.querySelectorAll(".tel").forEach(a=>{
+  if(PHONE){a.href="tel:"+PHONE;}
+  else{a.href="#quote";}
+});
+
+// header + mobile bar state
+const hdr=$("hdr"),mob=$("mob");
+// parallax
+const floats=[...document.querySelectorAll("[data-speed]")];
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let ticking=false;
+function onScroll(){
+  const y=scrollY;
+  hdr.classList.toggle("scrolled",y>20);
+  mob.classList.toggle("on",y>innerHeight*.6);
+  if(!reduce&&y<innerHeight*1.4){for(const el of floats){el.style.transform=`translate3d(0,${(y*parseFloat(el.dataset.speed)).toFixed(1)}px,0)`;}}
+  ticking=false;
+}
+addEventListener("scroll",()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
+onScroll();
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}},{rootMargin:"0px 0px -8% 0px",threshold:.08});
+document.querySelectorAll(".rev").forEach(el=>io.observe(el));
+
+// count-up stats
+const cio=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;cio.unobserve(e.target);
+  const el=e.target,end=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0);if(reduce)continue;const t0=performance.now();
+  const step=t=>{const p=Math.min(1,(t-t0)/1100),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec);if(p<1)requestAnimationFrame(step);};requestAnimationFrame(step);}},{threshold:.6});
+document.querySelectorAll("[data-count]").forEach(el=>cio.observe(el));
+
+// the page dims to evening tones while the reviews are on screen
+const tio=new IntersectionObserver(es=>{for(const e of es){document.documentElement.dataset.tone=e.isIntersecting?"dark":"";}},{rootMargin:"-40% 0px -40% 0px"});
+tio.observe($("reviews"));
+
+// review carousel arrows
+const rail=$("rail");
+const page=d=>{const c=rail.querySelector(".rv");const w=c?c.getBoundingClientRect().width+18:400;rail.scrollBy({left:d*w,behavior:reduce?"auto":"smooth"});};
+$("prev").addEventListener("click",()=>page(-1));$("next").addEventListener("click",()=>page(1));
+rail.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();page(1);}if(e.key==="ArrowLeft"){e.preventDefault();page(-1);}});
+
+// form
+$("f").addEventListener("submit",e=>{
+  e.preventDefault();const m=$("msg");
+  const svcs=[...document.querySelectorAll("#chips input:checked")].map(i=>i.value);
+  if(!$("name").value.trim()||$("phone").value.replace(/\D/g,"").length<10){m.className="msg err";m.textContent="Please add your name and a 10-digit phone number so Rene can reach you.";return;}
+  if(!svcs.length){m.className="msg err";m.textContent="Pick at least one service.";return;}
+  m.className="msg ok";m.textContent="Thanks, "+$("name").value.trim().split(" ")[0]+"! Rene will text you shortly with your quote.";
+  // LIVE SITE: send to Formspree / Netlify Forms here so the request reaches Rene's phone and email.
+});
+}
+</script>
+</body>
+</html>

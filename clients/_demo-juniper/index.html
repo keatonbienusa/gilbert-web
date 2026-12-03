@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juniper Lane Cleaning</title>
+<meta name="description" content="House cleaning in Gilbert, AZ: standard, deep, move-in/move-out and recurring cleans. Get an instant estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, trustworthy local service; plain words, one clear action (get a quote / call).
+   IDEA: a freshly cleaned Gilbert home on a bright desert morning.
+   PICTURE: layered SVG scene: San Tan mountains, sun, stucco house with tile roof, palm, sparkles.
+   COLOUR and TYPE: deep teal field, white ground, sunlit yellow accent; Outfit titles + Inter body.
+   LAYOUT: sticky bar with call button, hero scene, services, live instant-estimate form, areas, reviews, FAQ, footer. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1a1e);--ink:light-dark(#10232a,#e8f3f2);--soft:light-dark(#4a5e64,#a9c0c0);
+--teal:#0e6f73;--teal2:light-dark(#e6f4f3,#12302f);--sun:#ffc94a;--line:light-dark(#d9e6e5,#24413f);--card:light-dark(#ffffff,#10272a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(34px,5.2vw,54px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:700}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.demo{background:var(--sun);color:#10232a;font-size:13px;text-align:center;padding:6px 12px}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:1280px;margin:0 auto;flex-wrap:wrap}
+.logo{font:800 21px Outfit,sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
+nav{display:flex;gap:18px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;padding:8px 0}nav a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px;white-space:nowrap}
+.btn.pri{background:var(--teal);color:#fff}.btn.pri:hover{background:#0a5a5d}
+.btn.sun{background:var(--sun);color:#10232a}.btn.ghost{background:transparent;border:2px solid currentColor}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.hero{background:var(--teal);color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:end}
+.hero p{font-size:18px;color:#d8f0ee}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 18px}
+.hero ul{list-style:none;padding:0;margin:0 0 clamp(28px,4vw,56px);display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;color:#d8f0ee}
+.hero li::before{content:"✓ ";color:var(--sun);font-weight:700}
+.scene{display:block;width:100%;height:auto;max-height:440px}
+.sparkle{animation:tw 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.sparkle:nth-of-type(2){animation-delay:.8s}.sparkle:nth-of-type(3){animation-delay:1.6s}
+@keyframes tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.sparkle{animation:none}html{scroll-behavior:auto}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card .price{font:700 22px Outfit,sans-serif;color:var(--teal);white-space:nowrap}
+:root[data-theme=dark] .card .price{color:#5fd0c9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card .price{color:#5fd0c9}}
+.card p{color:var(--soft);font-size:15px;margin:0}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+.quote{background:var(--teal2)}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+.full{grid-column:1/-1}
+input,select{font:16px Inter,sans-serif;min-height:46px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.est{background:var(--teal);color:#fff;border-radius:22px;padding:26px;margin-top:8px}
+.est .num{font:800 clamp(44px,6vw,64px)/1 Outfit,sans-serif;white-space:nowrap}
+.est small{display:block;color:#d8f0ee;font-size:14px;margin-top:8px}
+.ok{grid-column:1/-1;background:#e3f7e8;color:#14532d;border-radius:12px;padding:12px 14px;display:none}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.areas span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500}
+.rev{border:2px dashed var(--line);border-radius:18px;padding:26px;text-align:center;color:var(--soft)}
+.rev b{display:block;font:800 40px Outfit,sans-serif;color:var(--ink)}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px;list-style-position:outside}
+details p{color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+footer{background:#0a2a2c;color:#cfe5e3}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+.mob{display:none}
+@media(max-width:860px){nav{display:none}.hero .wrap,.quote .wrap,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}.bar .btn{display:none}
+.mob{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;gap:10px}.mob .btn{flex:1;box-shadow:0 6px 20px rgba(0,0,0,.25)}body{padding-bottom:76px}}
+</style>
+</head>
+<body>
+<div class="demo">Sample website for a made-up business. Prices and contact details are examples.</div>
+<header><div class="bar">
+  <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3 3 12v13h22V12z" fill="#0e6f73"/><path d="M14 3 3 12h22z" fill="#ffc94a"/><path d="M19 15l1.2 2.6L23 19l-2.8 1.4L19 23l-1.2-2.6L15 19l2.8-1.4z" fill="#fff"/></svg>Juniper Lane Cleaning</a>
+  <nav><a href="#services">Services</a><a href="#quote">Pricing</a><a href="#areas">Areas</a><a href="#faq">FAQ</a></nav>
+  <a class="btn pri" href="tel:4805550142">Call (480) 555-0142</a>
+</div></header>
+
+<main id="top">
+<section class="band hero"><div class="wrap">
+  <div>
+    <h1>A spotless home in Gilbert, without lifting a finger</h1>
+    <p>Locally owned house cleaning for busy East Valley families. Same trusted crew every visit, and if anything's missed we come back within 48 hours.</p>
+    <div class="cta"><a class="btn sun" href="#quote">Get an instant estimate</a><a class="btn ghost" href="tel:4805550142">(480) 555-0142</a></div>
+    <ul><li>Same crew every visit</li><li>Pet-friendly products</li><li>48-hour re-clean promise</li></ul>
+  </div>
+  <svg class="scene" viewBox="0 0 600 420" role="img" aria-label="A clean stucco home with a tile roof and palm tree under the Arizona sun">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b8a8c"/><stop offset="1" stop-color="#7fd0c4"/></linearGradient>
+      <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbf3e6"/><stop offset="1" stop-color="#ead9c0"/></linearGradient>
+      <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9774f"/><stop offset="1" stop-color="#b65a37"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9f6ff"/><stop offset=".5" stop-color="#8fd3e8"/><stop offset="1" stop-color="#5bb0c9"/></linearGradient>
+    </defs>
+    <rect width="600" height="420" fill="url(#sky)" rx="24" ry="24"/>
+    <circle cx="470" cy="90" r="46" fill="#ffc94a"/><circle cx="470" cy="90" r="70" fill="#ffc94a" opacity=".18"/>
+    <path d="M0 250 90 170 150 205 230 140 330 215 400 175 480 220 600 160V420H0z" fill="#3d8a83" opacity=".55"/>
+    <path d="M0 290 120 230 220 265 340 220 460 262 600 230V420H0z" fill="#2f7a72" opacity=".7"/>
+    <rect y="340" width="600" height="80" fill="#e9d2a6"/><rect y="336" width="600" height="10" fill="#8cbf6b"/>
+    <ellipse cx="300" cy="352" rx="250" ry="12" fill="#000" opacity=".12"/>
+    <rect x="110" y="215" width="330" height="130" fill="url(#wall)"/>
+    <rect x="400" y="215" width="40" height="130" fill="#d8c3a3"/>
+    <path d="M90 222 275 140 460 222z" fill="url(#roof)"/><path d="M90 222 275 140 284 144 108 222z" fill="#f09a6f"/>
+    <g fill="none" stroke="#9e4a2b" stroke-width="2" opacity=".5"><path d="M140 208h270M175 192h200M210 176h130"/></g>
+    <rect x="245" y="260" width="54" height="85" rx="4" fill="#0e6f73"/><circle cx="288" cy="305" r="3.5" fill="#ffc94a"/>
+    <rect x="140" y="250" width="76" height="56" rx="4" fill="url(#glass)" stroke="#fff" stroke-width="5"/>
+    <rect x="330" y="250" width="76" height="56" rx="4" fill="url(#glass)" stroke="#fff" stroke-width="5"/>
+    <path d="M148 296 172 258M160 300 186 262" stroke="#fff" stroke-width="4" opacity=".7"/>
+    <path d="M338 296 362 258M350 300 376 262" stroke="#fff" stroke-width="4" opacity=".7"/>
+    <rect x="236" y="340" width="72" height="8" fill="#cdb48c"/>
+    <path d="M520 345c-4-60 0-110 8-150" stroke="#7a5233" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <g fill="#2f8f5b"><path d="M528 195c-30-6-58 4-74 22 26-6 50-8 74-22z"/><path d="M528 195c26-14 58-12 76 4-28 0-52-2-76-4z"/><path d="M528 195c-10-26-6-48 8-64 0 24-2 44-8 64z"/><path d="M528 195c20-16 26-40 18-62-6 22-12 42-18 62z"/><path d="M528 195c-22 10-34 32-34 54 12-22 22-38 34-54z"/></g>
+    <g fill="#5aa66e"><circle cx="92" cy="336" r="20"/><circle cx="118" cy="340" r="15"/><circle cx="460" cy="338" r="17"/></g>
+    <g fill="#fff">
+      <path class="sparkle" d="M178 238l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+      <path class="sparkle" d="M392 236l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+      <path class="sparkle" d="M300 248l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+    </g>
+  </svg>
+</div></section>
+
+<section class="band" id="services"><div class="wrap">
+  <h2>Cleaning services for every kind of week</h2>
+  <p>Every clean includes kitchens, bathrooms, dusting, floors, and making the beds. Pick the level you need.</p>
+  <div class="grid" id="svc"></div>
+  <p class="note">Example prices for a typical 3-bed, 2-bath home in Gilbert.</p>
+</div></section>
+
+<section class="band quote" id="quote"><div class="wrap">
+  <div>
+    <h2>Your instant estimate</h2>
+    <p>Answer a few questions and see your price right away. We'll confirm it by text within one business hour.</p>
+    <div class="est" aria-live="polite"><div class="num" id="price">$149</div><small id="pdesc">Standard clean · one time</small></div>
+  </div>
+  <form id="f" novalidate>
+    <label>Bedrooms<select id="beds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5+</option></select></label>
+    <label>Bathrooms<select id="baths"><option>1</option><option selected>2</option><option>3</option><option>4+</option></select></label>
+    <label class="full">Type of clean<select id="type"></select></label>
+    <label class="full">How often?<select id="freq"><option value="0">One time</option><option value=".20">Weekly (save 20%)</option><option value=".15">Every 2 weeks (save 15%)</option><option value=".10">Monthly (save 10%)</option></select></label>
+    <label>Your name<input id="name" autocomplete="name" required></label>
+    <label>Mobile number<input id="phone" type="tel" autocomplete="tel" required></label>
+    <label>ZIP code<input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code"></label>
+    <label>Preferred date<input id="date" type="date"></label>
+    <button class="btn pri full" type="submit">Request this cleaning</button>
+    <div class="ok" id="ok" role="status"></div>
+  </form>
+</div></section>
+
+<section class="band" id="areas"><div class="wrap two">
+  <div>
+    <h2>Proudly serving the East Valley</h2>
+    <p>Based in Gilbert and cleaning homes across the southeast Valley every day of the week.</p>
+    <div class="areas"><span>Gilbert</span><span>Chandler</span><span>Mesa</span><span>Queen Creek</span><span>San Tan Valley</span><span>Higley</span></div>
+  </div>
+  <div class="rev"><b>★★★★★</b>The business's real Google reviews appear here, pulled from its Google listing.</div>
+</div></section>
+
+<section class="band" id="faq" style="background:var(--teal2)"><div class="wrap two">
+  <h2>Questions people ask</h2>
+  <div id="faqs"></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <div><div class="logo" style="margin-bottom:6px">Juniper Lane Cleaning</div>Gilbert, AZ · Mon–Sat, 7am–6pm</div>
+  <div>(480) 555-0142<br>hello@example.com</div>
+</div></footer>
+
+<div class="mob"><a class="btn pri" href="tel:4805550142">Call now</a><a class="btn sun" href="#quote">Free estimate</a></div>
+
+<script>
+{
+const SVC=[
+  {id:"std",name:"Standard clean",m:1,base:149,d:"Kitchen, baths, dusting, vacuum and mop throughout. Great for keeping up."},
+  {id:"deep",name:"Deep clean",m:1.6,base:239,d:"Everything in standard, plus baseboards, cabinet fronts, inside the microwave, and built-up grime."},
+  {id:"move",name:"Move-in / move-out",m:1.9,base:289,d:"Empty-home clean, including inside cabinets, the fridge and the oven. Ready for the walkthrough."},
+  {id:"air",name:"Airbnb turnover",m:.9,base:129,d:"Fast, checklist-based reset between guests, with laundry and restocking available."}
+];
+const FAQ=[
+  ["Do I need to be home?","No. Most clients give us a door code or lockbox. We text you when we arrive and when we're done."],
+  ["Do you bring your own supplies?","Yes, all equipment and products. Pet-safe and fragrance-free options are available at no extra cost."],
+  ["What if something gets missed?","Tell us within 48 hours and we'll come back and re-clean that area for free."],
+  ["How do I pay?","By card or Zelle after the clean. No deposit is needed for standard cleans."]
+];
+const $=id=>document.getElementById(id);
+$("svc").innerHTML=SVC.map(s=>`<div class="card"><h3>${s.name}</h3><div class="price">from $${s.base}</div><p>${s.d}</p></div>`).join("");
+$("type").innerHTML=SVC.map(s=>`<option value="${s.id}">${s.name}</option>`).join("");
+$("faqs").innerHTML=FAQ.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+const fl=$("freq");
+function calc(){
+  const b=parseInt($("beds").value),ba=parseInt($("baths").value),s=SVC.find(x=>x.id===$("type").value);
+  const raw=s.base+((b-3)*20+(ba-2)*20)*s.m, off=parseFloat(fl.value);
+  const p=Math.round(raw*(1-off)/5)*5;
+  $("price").textContent="$"+p;
+  $("pdesc").textContent=s.name+" · "+fl.options[fl.selectedIndex].text.replace(/ \(.*/,"").toLowerCase()+(off?" · per visit":"");
+  return p;
+}
+["beds","baths","type","freq"].forEach(id=>$(id).addEventListener("change",calc));
+calc();
+const d=new Date();d.setDate(d.getDate()+1);
+$("date").min=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+$("f").addEventListener("submit",e=>{
+  e.preventDefault();
+  const ok=$("ok");
+  if(!$("name").value.trim()||$("phone").value.replace(/\D/g,"").length<10){
+    ok.style.display="block";ok.style.background="#fde8e8";ok.style.color="#7f1d1d";
+    ok.textContent="Please add your name and a 10-digit mobile number so we can confirm.";return;
+  }
+  ok.style.display="block";ok.style.background="";ok.style.color="";
+  ok.textContent="Demo only: on the live site, this request goes straight to the owner's phone and email.";
+});
+}
+</script>
+</body>
+</html>
