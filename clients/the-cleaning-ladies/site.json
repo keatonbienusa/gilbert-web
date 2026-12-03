@@ -1,0 +1,233 @@
+{
+ "slug": "the-cleaning-ladies",
+ "short": "The Cleaning Ladies",
+ "title": "The Cleaning Ladies | House Cleaning in Mesa, AZ",
+ "desc": "The Cleaning Ladies: house and apartment cleaning in Mesa, AZ. Here to make your life simple, always with a smile.",
+ "fonts": "family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Great+Vibes&family=Nunito+Sans:wght@400;600;700",
+ "headfont": "\"Cormorant Garamond\",Georgia,serif",
+ "bodyfont": "\"Nunito Sans\"",
+ "headw": "700",
+ "headls": "-.01em",
+ "h1max": "86px",
+ "qw": "600",
+ "notes": "VOICE: warm, kind and personal; their own motto \"Here to make your life simple, always with a smile!\"\n   IDEA: a soft, sunlit bedroom faded behind a site that feels like their own scrapbook-style Google graphic.\n   PICTURE: three pinned polaroids of their real jobs, drifting at different speeds.\n   COLOUR and TYPE: blush cream, cocoa and dusty rose; reviews deepen to cocoa. Great Vibes script (like their logo) + Cormorant Garamond + Nunito Sans.\n   NOTE: Google shows 4.7 from 34 reviews, including a 3-star (missed spots on a move-in clean) and a 1-star; only real 5-star reviews are quoted here.\n   TODO before going live: confirm services, prices policy, owner name, and photo use. Background image is CC0 stock (rawpixel), not their work.",
+ "pal": {
+  "bg": "#fbf6f3",
+  "ink": "#3b2a26",
+  "soft": "#7a6560",
+  "line": "#efe1da",
+  "card": "#fffdfb",
+  "tint": "#f7ece7",
+  "tintA": "rgba(246,233,227,.9)",
+  "acc": "#a8545c",
+  "acc2": "#d9a3a0",
+  "acc3": "#f6e3e1",
+  "star": "#d9a23a",
+  "accShadow": "rgba(168,84,92,.5)",
+  "kdark": "#f0b9b6"
+ },
+ "dark": {
+  "bg": "#2a1d1b",
+  "ink": "#f8eeea",
+  "soft": "#c2aaa3",
+  "line": "#45302c",
+  "card": "#352522",
+  "tint": "#2f211e"
+ },
+ "radius": "18px",
+ "btnr": "999px",
+ "icr": "50%",
+ "em": "italic",
+ "bg": "{{bg:bedroom-skylights.jpg}}",
+ "bgpos": "center 50%",
+ "bgop": "0.66",
+ "bgdrop": "0.36",
+ "logocss": ".logo b{font:400 34px/1 \"Great Vibes\",cursive;color:var(--ink);letter-spacing:0}\n.logo small{display:block;font:600 10.5px \"Nunito Sans\",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:2px}",
+ "logo": "<span><b>The Cleaning Ladies</b><small>Mesa, Arizona</small></span>",
+ "frame": "polaroids",
+ "stage": "    <div class=\"pol p1\" data-speed=\"-.14\"><span class=\"pin\"></span><img src=\"{{img:src/photos/p1.jpg|520}}\" alt=\"\"></div>\n    <div class=\"pol p2\" data-speed=\"-.04\"><span class=\"pin\"></span><img src=\"{{img:src/photos/p8.jpg|520}}\" alt=\"\"></div>\n    <div class=\"pol p3\" data-speed=\".08\"><span class=\"pin\"></span><img src=\"{{img:src/photos/p3.jpg|520}}\" alt=\"\"></div>\n    <div class=\"glass g1\" data-speed=\".16\"><div class=\"muted\">Google rating</div><div style=\"display:flex;align-items:baseline;gap:12px\"><span class=\"big\">4.7</span><span class=\"stars\">★★★★★</span></div><div class=\"muted\" style=\"margin-top:6px\">from 34 reviews</div></div>\n    <div class=\"glass g3\" data-speed=\".24\"><span class=\"stars\" style=\"font-size:14px\">★★★★★</span><div style=\"margin:8px 0 10px;font-size:16px;line-height:1.5\">“They left my house spotless!”</div><div class=\"muted\">Marjorie M. · Google review</div></div>",
+ "worknav": "Our work",
+ "whynav": "Why us",
+ "phonefmt": "(480) 616-9370",
+ "phone": "4806169370",
+ "kicker": "House cleaning · Mesa, AZ",
+ "h1": "Here to make your life <em>simple.</em>",
+ "lede": "Friendly, detail-loving house cleaning in Mesa. Regular cleans, deep cleans and move-in cleaning, for apartments and houses alike. Always with a smile.",
+ "cta": "Free quote",
+ "mobcta": "Free quote",
+ "proof": "Rated 4.7 from 34 Google reviews",
+ "stats": [
+  [
+   "4.7",
+   "Google rating",
+   "4.7",
+   "1"
+  ],
+  [
+   "34",
+   "Google reviews",
+   "34"
+  ],
+  [
+   "Mon–Fri",
+   "8am to 4pm"
+  ],
+  [
+   "Any size",
+   "apartments and houses"
+  ]
+ ],
+ "svch2": "A little help goes<br>a long way.",
+ "svclede": "Whether it's your first time hiring a cleaner or your fiftieth.",
+ "svctodo": "// From the reviews. TODO: confirm the full list and whether they quote by size or by the hour.",
+ "svc": [
+  [
+   "home",
+   "Regular house cleaning",
+   "Every room fresh and clean, on a schedule that suits you."
+  ],
+  [
+   "spark",
+   "Deep cleaning",
+   "Hard water off the shower glass, appliances shining, every corner done."
+  ],
+  [
+   "box",
+   "Move-in cleaning",
+   "A reset for an empty home before your boxes arrive."
+  ],
+  [
+   "apt",
+   "Apartments too",
+   "Big house or small apartment, the same care either way."
+  ],
+  [
+   "users",
+   "Before guests arrive",
+   "On time and done before your company walks in the door."
+  ],
+  [
+   "smile",
+   "First-timers welcome",
+   "Never hired a cleaner before? You're in kind, respectful hands."
+  ]
+ ],
+ "work": {
+  "layout": "row",
+  "kicker": "Our work",
+  "quote": "“This was my first time ever hiring a cleaning service… <span>they completely exceeded my expectations!</span>”",
+  "note": "Sophia A., Google review. Photos from The Cleaning Ladies' own jobs.",
+  "photos": [
+   [
+    "{{img:src/photos/p4.jpg|640}}",
+    "A kitchen cleaned by The Cleaning Ladies",
+    "Kitchen, sparkling."
+   ],
+   [
+    "{{img:src/photos/p6.jpg|640}}",
+    "A glass shower cleaned by The Cleaning Ladies",
+    "Shower glass, clear again."
+   ],
+   [
+    "{{img:src/photos/p2.jpg|640}}",
+    "An empty room cleaned before move-in",
+    "Ready for move-in day."
+   ]
+  ]
+ },
+ "whyq": "“10/10 service, <span>will definitely recommend to family and friends.</span>”",
+ "whynote": "Yessenia A., who found The Cleaning Ladies on TikTok.",
+ "why": [
+  [
+   "On time",
+   "Customers mention it, especially the ones with guests on the way."
+  ],
+  [
+   "Kind and respectful",
+   "A team that's easy to have in your home."
+  ],
+  [
+   "Eye for detail",
+   "Every corner, appliance and mirror looked after."
+  ],
+  [
+   "Easy for first-timers",
+   "No stress if you've never hired a cleaning service before."
+  ]
+ ],
+ "revh2": "Kind words from Mesa.",
+ "rating": "4.7",
+ "count": 34,
+ "maps": "https://maps.google.com/?cid=13471508187283505315",
+ "reviews": [
+  [
+   "Sophia A.",
+   "5 months ago",
+   "This was my first time ever hiring a cleaning service, and I was honestly a little nervous but they completely exceeded my expectations! The team was so kind, professional, and respectful. Their attention to detail was amazing, and they left my house absolutely spotless. Every room looked and felt so fresh and clean."
+  ],
+  [
+   "Marjorie M.",
+   "4 months ago",
+   "Im so obsessed with this cleaning service team. They arrived on time, which was essential for me since I had guest coming over later that day. They left my house spotless! Every corner I turned, it was looking clean / shiny and my appliances looked brand new. I would recommend them to anyone whether you have an apartment or a house, they get the job done✨"
+  ],
+  [
+   "Yessenia A.",
+   "5 months ago",
+   "the group arrived on time, very satisfied with the cleaning, i did come across you guys on my FYP on tiktok and decided to reach out, i definitely do not regret it. 10/10 service will definitely recommend to family and friends and will definitely use again in hopes of monthly cleanings!!"
+  ]
+ ],
+ "cols": [
+  "#a8545c",
+  "#7a5148",
+  "#c27c6f",
+  "#5d4039"
+ ],
+ "qh2": "Let us take it off your plate.",
+ "qlede": "Tell us a little about your home and we'll text you back with a quote.",
+ "steps": [
+  [
+   "Send your request.",
+   "Just a minute."
+  ],
+  [
+   "Get your quote",
+   "and pick a weekday that works."
+  ],
+  [
+   "Enjoy a simpler week.",
+   "With a smile."
+  ]
+ ],
+ "chiplabel": "What do you need?",
+ "chips": [
+  "Regular cleaning",
+  "Deep clean",
+  "Move-in",
+  "Apartment",
+  "One-time"
+ ],
+ "selects": [
+  [
+   "Bedrooms",
+   [
+    "1",
+    "2",
+    "*3",
+    "4",
+    "5+"
+   ]
+  ],
+  [
+   "Bathrooms",
+   [
+    "1",
+    "*2",
+    "3",
+    "4+"
+   ]
+  ]
+ ],
+ "notesph": "Pets, problem spots, guests coming, best day…",
+ "footline": "House cleaning · Mesa, Arizona",
+ "footextra": "<a class=\"ext\" href=\"https://www.facebook.com/profile.php?id=100063962891973\">Facebook</a>"
+}

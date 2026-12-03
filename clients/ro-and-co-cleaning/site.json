@@ -1,0 +1,240 @@
+{
+ "slug": "ro-and-co-cleaning",
+ "short": "RO & CO",
+ "title": "RO &amp; CO Residential and Commercial Cleaning | Chandler, AZ",
+ "desc": "RO &amp; CO: 5.0-star residential and commercial cleaning in Chandler, AZ. Homes, offices, listing prep, move-outs, post-construction and short-term rentals.",
+ "fonts": "family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700",
+ "headfont": "\"DM Serif Display\",Georgia,serif",
+ "bodyfont": "Manrope",
+ "headw": "400",
+ "headls": "-.01em",
+ "qw": "400",
+ "notes": "VOICE: polished and assured, like their own flyers (\"Consider It Clean\").\n   IDEA: a five-star hotel standard for homes and offices. Their real brand colours: deep navy and gold.\n   PICTURE: their own team photo in a gold-outlined frame, glass cards drifting over it; a luxury bathroom faded behind the site.\n   TYPE: DM Serif Display + Manrope. Emblem cropped from RO & CO's own flyer.\n   TODO before going live: confirm services and service area, get the logo file, confirm we may use their photos.\n   Background image is CC0 stock (rawpixel), not their work.",
+ "pal": {
+  "bg": "#f6f7f9",
+  "ink": "#12233d",
+  "soft": "#5a6578",
+  "line": "#e2e6ee",
+  "card": "#ffffff",
+  "tint": "#eef1f6",
+  "tintA": "rgba(238,241,246,.9)",
+  "acc": "#12233d",
+  "acc2": "#b8913a",
+  "acc3": "#f3ecdc",
+  "star": "#c9a03f",
+  "accShadow": "rgba(18,35,61,.5)",
+  "kdark": "#d9b765"
+ },
+ "dark": {
+  "bg": "#0c1729",
+  "ink": "#eef2f8",
+  "soft": "#9aa6ba",
+  "line": "#1e2c44",
+  "card": "#13213a",
+  "tint": "#101d33"
+ },
+ "radius": "14px",
+ "btnr": "10px",
+ "icr": "12px",
+ "em": "italic",
+ "bg": "{{bg:bathroom-luxury.jpg}}",
+ "bgpos": "center 45%",
+ "bgop": "0.7",
+ "bgdrop": "0.38",
+ "logocss": ".logo img{width:42px;height:42px;border-radius:50%;flex:none}\n.logo b{display:block;font:400 23px \"DM Serif Display\",serif;letter-spacing:.01em}.logo b em{color:var(--acc2);font-style:normal}\n.logo small{display:block;font:600 10.5px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}",
+ "logo": "<img src=\"{{png:src/logo.png}}\" alt=\"\"><span><b>RO <em>&amp;</em> CO</b><small>Residential &amp; Commercial Cleaning</small></span>",
+ "frame": "frame",
+ "stage": "    <div class=\"frame\" data-speed=\"-.05\"><img src=\"{{img:src/photos/p2.jpg|1000}}\" alt=\"\" data-speed-img=\".06\"></div>\n    <div class=\"glass g1\" data-speed=\"-.14\"><div class=\"muted\">Google rating</div><div style=\"display:flex;align-items:baseline;gap:12px\"><span class=\"big\">5.0</span><span class=\"stars\">★★★★★</span></div><div class=\"muted\" style=\"margin-top:6px\">from 30 reviews</div></div>\n    <div class=\"glass g2\" data-speed=\".1\"><div style=\"font-weight:700\"><span class=\"dot\"></span>Done in 2–2.5 hours</div><div class=\"muted\" style=\"margin-top:4px\">A full crew works together, so your day isn't lost</div></div>\n    <div class=\"glass g3\" data-speed=\".2\"><span class=\"stars\" style=\"font-size:14px\">★★★★★</span><div style=\"margin:8px 0 10px;font-size:16px;line-height:1.5\">“Whenever they come it’s the best day of the week!”</div><div class=\"muted\">Claire R. · Google review</div></div>",
+ "worknav": "Our work",
+ "whynav": "Why RO &amp; CO",
+ "phonefmt": "(602) 632-8509",
+ "phone": "6026328509",
+ "kicker": "5.0 on Google · Chandler, AZ",
+ "h1": "Consider it <em>clean.</em>",
+ "lede": "Residential and commercial cleaning from a professional crew. Homes, offices, listings and rentals, left spotless and smelling amazing.",
+ "cta": "Free estimate",
+ "mobcta": "Free estimate",
+ "proof": "Rated 5.0 from 30 Google reviews",
+ "stats": [
+  [
+   "5.0",
+   "Google rating",
+   "5.0",
+   "1"
+  ],
+  [
+   "30",
+   "Google reviews",
+   "30"
+  ],
+  [
+   "2–2.5 hrs",
+   "for a full home clean, per one regular"
+  ],
+  [
+   "7 days",
+   "open 8am to 5pm"
+  ]
+ ],
+ "svch2": "Homes, offices and<br>everything in between.",
+ "svclede": "From your weekly clean to getting a listing photo-ready.",
+ "svctodo": "// From RO & CO's own flyers and reviews. TODO: confirm pricing approach and service area.",
+ "svc": [
+  [
+   "home",
+   "Home cleaning",
+   "Regular and deep cleans: trash out, everything dusted, kitchens and bathrooms sparkling."
+  ],
+  [
+   "office",
+   "Offices & commercial",
+   "Reliable, detail-minded cleaning for offices and business spaces."
+  ],
+  [
+   "sign",
+   "Listing prep for realtors",
+   "Show-ready homes that make a great first impression on buyers."
+  ],
+  [
+   "box",
+   "Move-in & move-out",
+   "Smooth transitions for buyers, sellers and renters."
+  ],
+  [
+   "hammer",
+   "Post-construction",
+   "Dust and debris cleared so the new work actually looks its best."
+  ],
+  [
+   "key",
+   "Short-term rentals",
+   "Quick, reliable turnovers that keep your guests coming back."
+  ]
+ ],
+ "work": {
+  "layout": "side",
+  "kicker": "Consider it clean",
+  "quote": "“You can truly see the commitment and dedication <span>they put into their work.</span>”",
+  "note": "Karina L., Google review. Photos from RO &amp; CO's own jobs.",
+  "photos": [
+   [
+    "{{img:src/photos/p0.jpg|640}}",
+    "A bedroom cleaned by RO & CO",
+    "A bedroom, finished."
+   ],
+   [
+    "{{img:src/photos/p7.jpg|640}}",
+    "A Queen Creek bedroom cleaned by RO & CO",
+    "A Queen Creek home, done."
+   ]
+  ]
+ },
+ "whyq": "“Their prices are very affordable, and the quality of their service <span>is truly worth it.</span>”",
+ "whynote": "Melissa L., who has RO &amp; CO clean her office.",
+ "why": [
+  [
+   "Right on time",
+   "“Always arrive right on time and with a smile,” as one regular put it."
+  ],
+  [
+   "A full crew, working fast",
+   "They come as a team, so a full clean takes hours, not your whole day."
+  ],
+  [
+   "Homes and businesses",
+   "Customers trust them with their houses and their offices."
+  ],
+  [
+   "A partner for realtors",
+   "Listing prep and move-out cleans that help homes show their best."
+  ]
+ ],
+ "revh2": "30 reviews. A 5.0 rating.",
+ "rating": "5.0",
+ "count": 30,
+ "maps": "https://maps.google.com/?cid=13740126038522722158",
+ "reviews": [
+  [
+   "Claire R.",
+   "3 weeks ago",
+   "You will love Ro&co! They are so professional! Always arrive right on time and with a smile! The house always smells so amazing and everything looks great. All trash cans emptied, everything dusted and clean, bathroom and kitchen sparkling etc. not to mention they come as a crew and work fast! I don’t have to leave my house for 6 hours, they’re in and out in 2-2.5 hours! Whenever they come it’s the best day of the week!"
+  ],
+  [
+   "Melissa L.",
+   "3 weeks ago",
+   "I highly recommend this cleaning company. I am very satisfied with the service they provide for my office; they are extremely responsible, attentive, and do an excellent job, always paying attention to detail and leaving everything spotless. Furthermore, their prices are very affordable, and the quality of their service is truly worth it."
+  ],
+  [
+   "Karina L.",
+   "3 weeks ago",
+   "Excellent service! Very professional, kind, and attentive to every detail. You can truly see the commitment and dedication they put into their work. I would recommend them to anyone looking for reliable cleaning services for their home or business."
+  ],
+  [
+   "Maria V.",
+   "2 weeks ago",
+   "I’m so happy with the cleaning services I received! They did such a wonderful job, paid attention to the little details, and left everything looking and feeling so fresh and clean. I truly appreciate their hard work and care."
+  ],
+  [
+   "María M.",
+   "3 weeks ago",
+   "They do an amazing job! Everything is always spotless, clean, and well organized. They are professional, reliable, and pay great attention to detail. Definitely a five-star experience! I will continue using their service."
+  ]
+ ],
+ "cols": [
+  "#b8913a",
+  "#3a5a8c",
+  "#8a6a2c",
+  "#5b7bb0",
+  "#a07b2e"
+ ],
+ "qh2": "Let's get you on the schedule.",
+ "qlede": "Tell us about your home or space and RO &amp; CO will follow up with a free estimate.",
+ "steps": [
+  [
+   "Send your request.",
+   "About a minute."
+  ],
+  [
+   "Get your free estimate",
+   "and a time that works."
+  ],
+  [
+   "Consider it clean.",
+   "That's the whole idea."
+  ]
+ ],
+ "chiplabel": "What do you need?",
+ "chips": [
+  "Home cleaning",
+  "Deep clean",
+  "Move-in / out",
+  "Listing prep",
+  "Post-construction",
+  "Office",
+  "Short-term rental"
+ ],
+ "selects": [
+  [
+   "Home or business?",
+   [
+    "*Home",
+    "Business",
+    "Rental property"
+   ]
+  ],
+  [
+   "Bedrooms",
+   [
+    "1",
+    "2",
+    "*3",
+    "4",
+    "5+",
+    "N/A"
+   ]
+  ]
+ ],
+ "notesph": "Square footage, pets, how often, best days…",
+ "footline": "Residential &amp; commercial cleaning · Chandler, Arizona",
+ "footextra": "<a class=\"ext\" href=\"mailto:sales@rococleaners.com\">sales@rococleaners.com</a><a class=\"ext\" href=\"https://www.instagram.com/roandcocleaners/\">@roandcocleaners</a>"
+}

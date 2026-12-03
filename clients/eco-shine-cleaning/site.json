@@ -1,0 +1,228 @@
+{
+ "slug": "eco-shine-cleaning",
+ "short": "Eco Shine",
+ "title": "Eco Shine Cleaning | House Cleaning in Chandler, AZ",
+ "desc": "Eco Shine Cleaning: 4.9-star house cleaning in Chandler, AZ. Weekly service, one-time cleans and vacation homes.",
+ "fonts": "family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600",
+ "headfont": "Outfit,system-ui,sans-serif",
+ "bodyfont": "Inter",
+ "headw": "600",
+ "headls": "-.03em",
+ "qw": "500",
+ "notes": "VOICE: friendly, upbeat, easy-going; \"very easy to deal with\" is the thing customers mention most.\n   IDEA: fresh air and green light. A modern house with a garden sits faded behind the site.\n   PICTURE: a round window onto a bright kitchen, with a dashed orbit ring and glass cards.\n   COLOUR and TYPE: crisp white and forest green with a mint tint; reviews deepen to forest. Outfit + Inter.\n   TODO before going live: the name says \"Eco\", but nothing we found confirms eco-friendly products, so the copy doesn't claim it.\n   Ask. Also confirm the photos are their own jobs (some look like staged/stock shots), service list and hours\n   (Google lists 6:30–10:00 PM, which looks like a typo). Background image is CC0 stock (rawpixel), not their work.",
+ "pal": {
+  "bg": "#f7faf7",
+  "ink": "#13241b",
+  "soft": "#5a6b61",
+  "line": "#dfe9e2",
+  "card": "#ffffff",
+  "tint": "#eef5f0",
+  "tintA": "rgba(236,245,238,.9)",
+  "acc": "#2f6b4f",
+  "acc2": "#8cc9a3",
+  "acc3": "#e2f1e7",
+  "star": "#f0b429",
+  "accShadow": "rgba(47,107,79,.55)",
+  "kdark": "#9fdcb6"
+ },
+ "dark": {
+  "bg": "#0e1f17",
+  "ink": "#eef6f1",
+  "soft": "#9ab5a6",
+  "line": "#1d3529",
+  "card": "#132a20",
+  "tint": "#11261c"
+ },
+ "radius": "26px",
+ "btnr": "999px",
+ "icr": "50%",
+ "em": "normal",
+ "bg": "{{bg:house-garden-modern.jpg}}",
+ "bgpos": "center 40%",
+ "bgop": "0.62",
+ "bgdrop": "0.34",
+ "logocss": ".logo i{width:38px;height:38px;border-radius:50% 50% 50% 8px;background:var(--acc);display:grid;place-items:center;flex:none}\n.logo i svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}\n.logo b{font:700 21px Outfit,sans-serif;letter-spacing:-.02em}.logo b span{color:var(--acc)}",
+ "logo": "<i><svg viewBox=\"0 0 24 24\"><path d=\"M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z\"/></svg></i><b>Eco <span>Shine</span></b>",
+ "frame": "circle",
+ "stage": "    <div class=\"ring\" data-speed=\"-.18\"></div>\n    <div class=\"frame\" data-speed=\"-.05\"><img src=\"{{img:src/photos/p0.jpg|900}}\" alt=\"\" data-speed-img=\".06\"></div>\n    <div class=\"glass g1\" data-speed=\"-.12\"><div class=\"muted\">Google rating</div><div style=\"display:flex;align-items:baseline;gap:12px\"><span class=\"big\">4.9</span><span class=\"stars\">★★★★★</span></div><div class=\"muted\" style=\"margin-top:6px\">from 72 reviews</div></div>\n    <div class=\"glass g2\" data-speed=\".12\"><div style=\"font-weight:600\"><span class=\"dot\"></span>Weekly check-ins</div><div class=\"muted\" style=\"margin-top:4px\">Special requests, talked through every week</div></div>\n    <div class=\"glass g3\" data-speed=\".22\"><span class=\"stars\" style=\"font-size:14px\">★★★★★</span><div style=\"margin:8px 0 10px;font-size:16px;line-height:1.5\">“They are at least a head above everyone else!”</div><div class=\"muted\">Vivian K. · Google review</div></div>",
+ "worknav": "Photos",
+ "whynav": "Why Eco Shine",
+ "phonefmt": "(602) 775-3175",
+ "phone": "6027753175",
+ "kicker": "4.9 on Google · Chandler, AZ",
+ "h1": "Your home, <em>shining</em> every week.",
+ "lede": "House cleaning in Chandler from Carlos and the Eco Shine crew. Weekly service, one-time cleans and vacation homes, with easy, clear communication the whole way.",
+ "cta": "Free quote",
+ "mobcta": "Free quote",
+ "proof": "Rated 4.9 from 72 Google reviews",
+ "stats": [
+  [
+   "4.9",
+   "Google rating",
+   "4.9",
+   "1"
+  ],
+  [
+   "72",
+   "Google reviews",
+   "72"
+  ],
+  [
+   "Weekly",
+   "service with check-ins"
+  ],
+  [
+   "Chandler",
+   "based right here"
+  ]
+ ],
+ "svch2": "Clean, your way.",
+ "svclede": "Tell Carlos what matters to you. Customers say every request gets met.",
+ "svctodo": "// From the reviews. TODO: confirm the full service list (deep cleans? move-outs? offices?) with Eco Shine.",
+ "svc": [
+  [
+   "cal",
+   "Weekly & recurring",
+   "A regular crew that checks in each week about anything special you need done."
+  ],
+  [
+   "spark",
+   "One-time cleans",
+   "A single visit that leaves the whole place spotless and better than expected."
+  ],
+  [
+   "sun",
+   "Vacation homes",
+   "Your second home cleaned and ready, whether you're there or not."
+  ]
+ ],
+ "work": {
+  "layout": "row",
+  "kicker": "From Eco Shine's photos",
+  "quote": "“Each and every week my expectations are exceeded and <span>all requests are always met.</span>”",
+  "note": "Matthew B., Google review.",
+  "photos": [
+   [
+    "{{img:src/photos/p1.jpg|640}}",
+    "A clean walk-in shower",
+    ""
+   ],
+   [
+    "{{img:src/photos/p5.jpg|640}}",
+    "A tidy bedroom",
+    ""
+   ],
+   [
+    "{{img:src/photos/p2.jpg|640}}",
+    "A clean bathroom",
+    ""
+   ]
+  ]
+ },
+ "whyq": "“Besides the actual cleaning, they are <span>very easy to deal with.</span>”",
+ "whynote": "Vivian K., who tried a few companies before settling on Eco Shine.",
+ "why": [
+  [
+   "Clear communication",
+   "Customers mention it again and again, from the first message to the last room."
+  ],
+  [
+   "Every request met",
+   "Weekly check-ins, so the little things on your list actually get done."
+  ],
+  [
+   "Punctual and thorough",
+   "Professional crews who take pride in leaving everything spotless."
+  ],
+  [
+   "A great price",
+   "“An amazing job for a great price,” said one vacation-home owner."
+  ]
+ ],
+ "revh2": "72 reviews. A 4.9 rating.",
+ "rating": "4.9",
+ "count": 72,
+ "maps": "https://maps.google.com/?cid=10431359073815129239",
+ "reviews": [
+  [
+   "Vivian K.",
+   "3 months ago",
+   "Very very happy with Ecoshine! We tried a few companies before settling with them and they are at least a head above everyone else! Besides the actual cleaning, they are very easy to deal with - responsive and accommodating. Highly recommend!"
+  ],
+  [
+   "Matthew B.",
+   "4 months ago",
+   "Carlos and the Eco Shine Cleaning crew have been terrific and always super friendly. We communicate weekly to discuss any special needs or requests. Each and every week my expectations are exceeded and all requests are always met. I highly recommend Eco Shine Cleaning!"
+  ],
+  [
+   "Omar V.",
+   "4 months ago",
+   "I recently hired Eco Shine Cleaning for my vacation home and they did an amazing job for a great price. Very professional I was very impressed in how clean my home was by far exceeded my expectations. I will definitely rehire them and highly recommend."
+  ],
+  [
+   "Rigo R.",
+   "5 months ago",
+   "The team was professional, punctual, and paid great attention to detail. They did an excellent job, leaving everything spotless and looking better than expected. Their communication was clear throughout the process, and they took pride in delivering high-quality results."
+  ],
+  [
+   "Stephanie H.",
+   "a month ago",
+   "I had a great experience with Eco Shine! I’m very happy with their service and would gladly recommend them. Thank you for a job well done!"
+  ]
+ ],
+ "cols": [
+  "#2f6b4f",
+  "#3f8f6a",
+  "#1f4d39",
+  "#6aa883",
+  "#285a43"
+ ],
+ "qh2": "Let's make it shine.",
+ "qlede": "Send a few details and Eco Shine will get back to you with a quote.",
+ "steps": [
+  [
+   "Send your request.",
+   "Takes a minute."
+  ],
+  [
+   "Talk it through",
+   "with Carlos and pick a time."
+  ],
+  [
+   "Come home to a shine.",
+   "Every week, if you like."
+  ]
+ ],
+ "chiplabel": "What are you looking for?",
+ "chips": [
+  "Weekly",
+  "Every 2 weeks",
+  "Monthly",
+  "One-time clean",
+  "Vacation home"
+ ],
+ "selects": [
+  [
+   "Bedrooms",
+   [
+    "1",
+    "2",
+    "*3",
+    "4",
+    "5+"
+   ]
+  ],
+  [
+   "Bathrooms",
+   [
+    "1",
+    "*2",
+    "3",
+    "4+"
+   ]
+  ]
+ ],
+ "notesph": "Special requests, pets, gate codes, best days…",
+ "footline": "House cleaning · Chandler, Arizona",
+ "footextra": "<a class=\"ext\" href=\"https://www.instagram.com/eco_shine_service/\">Instagram</a>"
+}

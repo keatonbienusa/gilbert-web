@@ -1,0 +1,242 @@
+{
+ "slug": "arizona-certified-cleaners",
+ "short": "Arizona Certified Cleaners",
+ "stars": "★★★★<span style=\"opacity:.3\">★</span>",
+ "title": "Arizona Certified Cleaners | Move-In &amp; Deep Cleaning in Gilbert, AZ",
+ "desc": "Arizona Certified Cleaners: move-in, deep and high-dusting cleaning in Gilbert, AZ, plus drywall and painting.",
+ "fonts": "family=Sora:wght@500;600;700&family=Inter:wght@400;500;600",
+ "headfont": "Sora,system-ui,sans-serif",
+ "bodyfont": "Inter",
+ "headw": "700",
+ "headls": "-.035em",
+ "qw": "600",
+ "notes": "VOICE: capable and straightforward; customers talk about professionalism, communication and the owner's personal touch.\n   IDEA: desert modern. Sun-warmed terracotta on stone, a bright white modern room faded behind the site.\n   PICTURE: their own photo of an empty, freshly cleaned entryway, framed against an offset terracotta slab.\n   COLOUR and TYPE: warm stone, slate ink, terracotta; reviews deepen to slate. Sora + Inter. Square \"AZ\" badge.\n   TODO before going live: \"Certified\" is in their name, but nothing here claims a certification; ask what it refers to.\n   Confirm commercial cleaning (their photos include a shop and an office), service area, and photo use.\n   Their listed website (arizonacertifiedcleanersllc.com) is a parked domain. Background image is CC0 stock (rawpixel), not their work.",
+ "pal": {
+  "bg": "#f5f2ee",
+  "ink": "#1e2a32",
+  "soft": "#5f6a70",
+  "line": "#e4ddd5",
+  "card": "#ffffff",
+  "tint": "#efe9e2",
+  "tintA": "rgba(236,229,221,.9)",
+  "acc": "#b4532f",
+  "acc2": "#e0a17f",
+  "acc3": "#f6e5dc",
+  "star": "#e3a32b",
+  "accShadow": "rgba(180,83,47,.5)",
+  "kdark": "#f0a585"
+ },
+ "dark": {
+  "bg": "#141c22",
+  "ink": "#eef1f3",
+  "soft": "#9aa6ad",
+  "line": "#25323b",
+  "card": "#1b262e",
+  "tint": "#18222a"
+ },
+ "radius": "8px",
+ "btnr": "8px",
+ "icr": "8px",
+ "em": "normal",
+ "bg": "{{bg:living-room-white-modern.jpg}}",
+ "bgpos": "center 40%",
+ "bgop": "0.66",
+ "bgdrop": "0.36",
+ "logocss": ".logo i{width:40px;height:40px;border-radius:8px;background:var(--acc);color:#fff;display:grid;place-items:center;font:700 15px Sora,sans-serif;font-style:normal;letter-spacing:-.02em;flex:none}\n.logo b{display:block;font:700 18px Sora,sans-serif;letter-spacing:-.03em}\n.logo small{display:block;font:500 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}",
+ "logo": "<i>AZ</i><span><b>Arizona Certified Cleaners</b><small>Gilbert, Arizona</small></span>",
+ "frame": "offset",
+ "stage": "    <div class=\"slab\" data-speed=\"-.12\"></div>\n    <div class=\"frame\" data-speed=\"-.04\"><img src=\"{{img:src/photos/p5.jpg|800}}\" alt=\"\" data-speed-img=\".06\"></div>\n    <div class=\"glass g1\" data-speed=\"-.14\"><div class=\"muted\">Google rating</div><div style=\"display:flex;align-items:baseline;gap:12px\"><span class=\"big\">4.4</span><span class=\"stars\">★★★★<span style=\"opacity:.3\">★</span></span></div><div class=\"muted\" style=\"margin-top:6px\">from 37 reviews</div></div>\n    <div class=\"glass g2\" data-speed=\".1\"><div style=\"font-weight:600\"><span class=\"dot\"></span>Drywall &amp; painting too</div><div class=\"muted\" style=\"margin-top:4px\">For when your place needs more than a clean</div></div>\n    <div class=\"glass g3\" data-speed=\".2\"><span class=\"stars\" style=\"font-size:14px\">★★★★★</span><div style=\"margin:8px 0 10px;font-size:16px;line-height:1.5\">“They made my house feel brand new.”</div><div class=\"muted\">Bianca S. · Google review</div></div>",
+ "worknav": "Our work",
+ "whynav": "Why us",
+ "phonefmt": "(480) 463-6237",
+ "phone": "4804636237",
+ "kicker": "Gilbert, AZ · Move-in specialists",
+ "h1": "Move-in ready, <em>top to bottom.</em>",
+ "lede": "Move-in, deep and everyday cleaning in Gilbert from Danielle and her team, with drywall and painting help when your place needs a little more.",
+ "cta": "Free quote",
+ "mobcta": "Free quote",
+ "proof": "Rated 4.4 from 37 Google reviews",
+ "stats": [
+  [
+   "4.4",
+   "Google rating",
+   "4.4",
+   "1"
+  ],
+  [
+   "37",
+   "Google reviews",
+   "37"
+  ],
+  [
+   "Mon–Fri",
+   "8am to 5pm"
+  ],
+  [
+   "Clean + paint",
+   "drywall and painting too"
+  ]
+ ],
+ "svch2": "From the ceiling fans<br>to the tile.",
+ "svclede": "The full reset, including the parts most cleaners skip.",
+ "svctodo": "// From the reviews and their own photos. TODO: confirm commercial cleaning and the full list with Danielle.",
+ "svc": [
+  [
+   "box",
+   "Move-in cleaning",
+   "Top to bottom, so your new place feels brand new before the furniture arrives."
+  ],
+  [
+   "spark",
+   "Deep cleaning",
+   "Thorough, detailed work on every room, with results you can see."
+  ],
+  [
+   "ladder",
+   "High dusting",
+   "Fans, ledges and the high spots, so the whole home feels light and airy."
+  ],
+  [
+   "grid",
+   "Tile & surface care",
+   "Tile brought back to life, plus tips on caring for your surfaces."
+  ],
+  [
+   "brush",
+   "Drywall & painting",
+   "Patching and paint from Gabriel, for when a clean alone won't do."
+  ],
+  [
+   "office",
+   "Commercial spaces",
+   "Shops and offices, cleaned with the same care as a home."
+  ]
+ ],
+ "work": {
+  "layout": "row",
+  "kicker": "Our work",
+  "quote": "“They even showed me new textures to my tile <span>I hadn’t noticed before.</span>”",
+  "note": "Bianca S., Google review. Photos from Arizona Certified Cleaners' own jobs.",
+  "photos": [
+   [
+    "{{img:src/photos/p0.jpg|640}}",
+    "A kitchen cleaned by Arizona Certified Cleaners",
+    "Kitchen, move-in ready."
+   ],
+   [
+    "{{img:src/photos/p8.jpg|640}}",
+    "A range and counters cleaned by Arizona Certified Cleaners",
+    "Stovetop and counters, done right."
+   ],
+   [
+    "{{img:src/photos/p9.jpg|640}}",
+    "Tall office windows with a ladder set up for high work",
+    "Tall windows, ladder out."
+   ]
+  ]
+ },
+ "whyq": "“I thought my house was dingy and needed paint and upgrades, <span>turns out it just needed the loving cleaning touch.</span>”",
+ "whynote": "Bianca S., after a move-in clean.",
+ "why": [
+  [
+   "Professional and punctual",
+   "It comes up in review after review."
+  ],
+  [
+   "Great communication",
+   "“Communication was great from start to finish,” as one customer put it."
+  ],
+  [
+   "Tips to keep it clean",
+   "Advice on caring for your surfaces after the crew leaves."
+  ],
+  [
+   "Respectful of your space",
+   "Thorough and efficient, and careful in your home."
+  ]
+ ],
+ "revh2": "What Gilbert says.",
+ "rating": "4.4",
+ "count": 37,
+ "maps": "https://maps.google.com/?cid=16866021364272711573",
+ "reviews": [
+  [
+   "Bianca S.",
+   "2 years ago",
+   "Arizona Certified Cleaners are the most professional and caring group of people! I used their “move in” service and they did not disappoint! They made my house feel brand new, and even showed me new textures to my tile I hadn’t noticed before. The high dusting was especially fantastic and my home feels light, clean, and airy."
+  ],
+  [
+   "Donette J.",
+   "3 months ago",
+   "Absolutely the best!! New move in cleaning top to bottom! From the crew to the owner hands down the upmost class, professionalism! Everything look beautiful!!! Thank you AZ Certified Cleaners Inc."
+  ],
+  [
+   "Craig T.",
+   "4 months ago",
+   "Arizona Certified Cleaners did an amazing job! The team was professional, punctual, and paid close attention to every detail. They went above and beyond to make everything spotless, and the quality of their work really shows. Communication was great from start to finish, and they made the whole process easy."
+  ],
+  [
+   "Miguel",
+   "a year ago",
+   "Danielle and her team do an amazing job with their cleaning services. Gabriel who handles drywall and the painting services has always been helpful and provides outstanding service with detailed work. Thank you for making my life easier."
+  ],
+  [
+   "Cecily W.",
+   "a year ago",
+   "They are professional, reliable, and truly great people. From start to finish, they were thorough, efficient, and respectful of our space. You can tell they take pride in their work, and it shows in the results."
+  ]
+ ],
+ "cols": [
+  "#b4532f",
+  "#5a7d8f",
+  "#c97a4f",
+  "#7a8f9c",
+  "#8c3f22"
+ ],
+ "qh2": "Tell us about the place.",
+ "qlede": "A few details and Danielle's team will get back to you with a quote.",
+ "steps": [
+  [
+   "Send your request.",
+   "About a minute."
+  ],
+  [
+   "Get your quote",
+   "and a weekday that works."
+  ],
+  [
+   "Walk into a fresh start.",
+   "Top to bottom."
+  ]
+ ],
+ "chiplabel": "What do you need?",
+ "chips": [
+  "Move-in clean",
+  "Deep clean",
+  "High dusting",
+  "Drywall / paint",
+  "Commercial"
+ ],
+ "selects": [
+  [
+   "Bedrooms",
+   [
+    "1",
+    "2",
+    "*3",
+    "4",
+    "5+",
+    "N/A"
+   ]
+  ],
+  [
+   "Is the home empty?",
+   [
+    "*Yes, empty",
+    "No, lived in"
+   ]
+  ]
+ ],
+ "notesph": "Square footage, move-in date, what needs extra love…",
+ "footline": "Cleaning, drywall &amp; painting · Gilbert, Arizona"
+}

@@ -10,6 +10,7 @@ who's interested. Outreach is never sent automatically: the owner reviews and se
 - `prospects/mark.py`: record outcomes (contacted / interested / preview-sent / won / no). `--list` shows the pipeline.
 - `outreach/STYLE.md`: the rules every message follows. Read it before writing any outreach.
 - `outreach/drafts-DATE.md`: the day's drafts.
+- `tools/preview/`: builds preview sites (`fetch_place.py` gathers facts and the business's own photos, `build.py` turns `clients/<slug>/site.json` into `index.html`, `shoot.js` takes the phone screenshot). Steps in `tools/preview/README.md`.
 - `clients/<business-slug>/index.html`: preview sites. `clients/rene-home-cleaning/` is the reference design: copy its structure, look and scroll effects for new sites, and change content, colours and icons to fit the business.
 
 ## Daily routine ("run today's prospects")
@@ -31,6 +32,7 @@ Tailor each preview to what the business really does (read its reviews and photo
 Images: only photos the business uploaded itself (not customers' photos) plus free-licence (CC0) stock for backgrounds; note which is which in the file.
 Embed images in index.html as data URIs so the single file opens with pictures in the app viewer.
 Save a phone screenshot as `clients/<slug>/preview-phone.jpg`: the first text sends that screenshot, and the link only goes out after they say yes.
+Use the tools in `tools/preview/` (see its README) rather than hand-copying a page.
 Then `python3 prospects/mark.py "<name>" preview-sent`.
 
 ## Places API key
@@ -38,5 +40,5 @@ Then `python3 prospects/mark.py "<name>" preview-sent`.
 If a cloud network secret for places.googleapis.com is configured instead, it is added by the proxy.
 
 ## Sender details for outreach
-Name: TODO (ask the owner)
+Name: Keaton Bienusa (texts are signed with the first name, Keaton)
 Mailing address for email signatures (CAN-SPAM): TODO (ask the owner; a PO box is fine)
