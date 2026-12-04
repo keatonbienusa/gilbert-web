@@ -1,0 +1,236 @@
+{
+ "slug": "junk-away-and-cleaning",
+ "short": "Junk Away",
+ "title": "Junk Away &amp; Cleaning | Junk Removal &amp; Cleanouts in San Tan Valley, AZ",
+ "desc": "Junk Away &amp; Cleaning LLC: junk removal, cleanouts, trash outs and cleaning in San Tan Valley, AZ. Call or text (619) 879-3021.",
+ "fonts": "family=Archivo:wght@600;800&family=Work+Sans:wght@400;500;600",
+ "headfont": "Archivo,system-ui,sans-serif",
+ "bodyfont": "\"Work Sans\"",
+ "headw": "800",
+ "headls": "-.03em",
+ "qw": "600",
+ "notes": "VOICE: quick, friendly, no-nonsense; reviews keep saying fast response, fair price, and they clean up after.\n   IDEA: their own brand: the lime green of their shirts and trailer on charcoal, a clean house and driveway faded behind.\n   PICTURE: the owners' own selfie in their green shirts, on a tilted print with a hazard-stripe band behind.\n   COLOUR and TYPE: off-white, charcoal, lime; reviews go charcoal. Archivo 800 + Work Sans.\n   Services are exactly the list painted on their trailer (their photo p4): junk removal, cleaning services, trash out,\n   move-in/move-out, garage cleanouts, property cleanouts, debris removal. \"Fast · Reliable · Affordable\" is also from the trailer.\n   TODO before going live: several photos (and one review) look like they're from California (Sacramento); confirm the service\n   area and which photos to use. Google lists them open 24 hours; confirm real hours. Confirm the owners' names for the copy.\n   Background image is CC0 stock (rawpixel), not their work. All other photos are their own Google uploads.",
+ "pal": {
+  "bg": "#f4f5f0",
+  "ink": "#16191c",
+  "soft": "#5b6166",
+  "line": "#e1e4dc",
+  "card": "#ffffff",
+  "tint": "#eceee6",
+  "tintA": "rgba(232,235,226,.9)",
+  "acc": "#3f9a12",
+  "acc2": "#8bd62c",
+  "acc3": "#e6f6d3",
+  "star": "#e8a823",
+  "accShadow": "rgba(63,154,18,.45)",
+  "kdark": "#9be04a"
+ },
+ "dark": {
+  "bg": "#121512",
+  "ink": "#eef2ea",
+  "soft": "#9aa596",
+  "line": "#232a22",
+  "card": "#1a1f19",
+  "tint": "#161a15"
+ },
+ "radius": "10px",
+ "btnr": "10px",
+ "icr": "10px",
+ "em": "normal",
+ "bg": "{{bg:house-driveway.jpg}}",
+ "bgpos": "center 60%",
+ "bgop": "0.6",
+ "bgdrop": "0.34",
+ "logocss": ".logo i{width:40px;height:40px;border-radius:10px;background:var(--acc2);color:#16191c;display:grid;place-items:center;flex:none}\n.logo i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}\n.logo b{display:block;font:800 19px Archivo,sans-serif;letter-spacing:-.03em}\n.logo small{display:block;font:600 10.5px \"Work Sans\",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}",
+ "logo": "<i><svg viewBox=\"0 0 24 24\"><path d=\"M2 6h11v10H2zM13 9h4l4 4v3h-8\"/><circle cx=\"6\" cy=\"18\" r=\"2\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/></svg></i><span><b>Junk Away</b><small>&amp; Cleaning LLC</small></span>",
+ "frame": "tilt",
+ "stage": "    <div class=\"stripe\" data-speed=\"-.1\"></div>\n    <div class=\"frame\" data-speed=\"-.04\" style=\"top:20%;height:50%;left:6%;width:86%\"><img src=\"{{img:src/photos/p0.jpg|1000}}\" alt=\"\" data-speed-img=\".06\" style=\"object-position:55% 40%\"><span class=\"tag\">Husband &amp; wife</span></div>\n    <div class=\"glass g1\" data-speed=\"-.14\"><div class=\"muted\">Google rating</div><div style=\"display:flex;align-items:baseline;gap:12px\"><span class=\"big\">5.0</span><span class=\"stars\">★★★★★</span></div><div class=\"muted\" style=\"margin-top:6px\">from 49 reviews</div></div>\n    <div class=\"glass g2\" data-speed=\".1\" style=\"top:68%\"><div style=\"font-weight:700\"><span class=\"dot\"></span>Call or text</div><div class=\"muted\" style=\"margin-top:4px\">Junk out, then cleaned up</div></div>\n    <div class=\"glass g3\" data-speed=\".2\"><span class=\"stars\" style=\"font-size:14px\">★★★★★</span><div style=\"margin:8px 0 10px;font-size:16px;line-height:1.5\">“Came out the same day and hauled away my stuff!”</div><div class=\"muted\">Gina C. · Google review</div></div>",
+ "worknav": "Our work",
+ "whynav": "Why us",
+ "phonefmt": "(619) 879-3021",
+ "phone": "6198793021",
+ "kicker": "San Tan Valley, AZ · Junk removal &amp; cleaning",
+ "h1": "Junk hauled. <em>Floors swept.</em>",
+ "lede": "Junk removal, cleanouts and cleaning around San Tan Valley from a husband-and-wife team with their own truck and trailer. Call or text for a price.",
+ "cta": "Get a price",
+ "mobcta": "Get a price",
+ "proof": "Rated 5.0 from 49 Google reviews",
+ "stats": [
+  [
+   "5.0",
+   "Google rating",
+   "5.0",
+   "1"
+  ],
+  [
+   "49",
+   "Google reviews",
+   "49"
+  ],
+  [
+   "Call or text",
+   "same number"
+  ],
+  [
+   "2-in-1",
+   "haul away + clean"
+  ]
+ ],
+ "svch2": "Haul it, then<br>clean it.",
+ "svclede": "Everything on the side of the green trailer.",
+ "svctodo": "// The list painted on their trailer. TODO: confirm prices aren't wanted here and the service area.",
+ "svc": [
+  [
+   "truck",
+   "Junk removal",
+   "Furniture, appliances and piles of stuff, loaded up and hauled away."
+  ],
+  [
+   "box",
+   "Garage cleanouts",
+   "Get your garage back, from the back wall to the door."
+  ],
+  [
+   "home",
+   "Property cleanouts",
+   "Whole homes and rentals emptied out and ready for what's next."
+  ],
+  [
+   "key",
+   "Move-in / move-out",
+   "Leftover stuff gone and the place cleaned for the next people."
+  ],
+  [
+   "trash",
+   "Trash outs &amp; debris",
+   "Bags, yard debris and job-site leftovers, cleared."
+  ],
+  [
+   "spark",
+   "Cleaning services",
+   "House cleaning too, right down to the appliances."
+  ]
+ ],
+ "work": {
+  "layout": "row",
+  "kicker": "Our work",
+  "quote": "“Came with professional truck and trailer, <span>worked quickly and even swept the floors.</span>”",
+  "note": "Martin C., Google review. Photos from Junk Away's own jobs.",
+  "photos": [
+   [
+    "{{img:src/photos/p6.jpg|640}}",
+    "A trailer loaded with old appliances and furniture",
+    "Loaded up and ready to go."
+   ],
+   [
+    "{{img:src/photos/p4.jpg|640}}",
+    "The green Junk Away trailer with its list of services",
+    "Look for the green trailer."
+   ],
+   [
+    "{{img:src/photos/p7.jpg|640}}",
+    "A full trailer load, tarped and strapped down",
+    "Strapped down and tarped."
+   ]
+  ]
+ },
+ "whyq": "“Husband and wife combo. Very professional and courteous!! <span>They completed the job in less time than expected.</span>”",
+ "whynote": "Stephen D., Google review.",
+ "why": [
+  [
+   "A husband-and-wife team",
+   "You deal with the same two people from the first call to the last load."
+  ],
+  [
+   "Quick to respond",
+   "“Super quick response and reasonable price,” in one customer's words."
+  ],
+  [
+   "Fair prices",
+   "Customers say they beat the competition on price."
+  ],
+  [
+   "They clean up after",
+   "The area gets swept and cleaned once the junk is gone."
+  ]
+ ],
+ "revh2": "What customers say.",
+ "rating": "5.0",
+ "count": 49,
+ "maps": "https://maps.google.com/?cid=16702742571439876592",
+ "reviews": [
+  [
+   "Martin C.",
+   "a month ago",
+   "Immediate service, lowest price, worked quickly and even swept the floors after waste removal. Came with professional truck and trailer, exceptional"
+  ],
+  [
+   "Stephen D.",
+   "a month ago",
+   "Husband and wife combo.  Very professional and courteous!!  They completed the job in less time than expected.  After the job they cleaned up the area too.  Not only that, they beat the competition in price (and earned a nice tip)!!  Highly recommend them and will use them again"
+  ],
+  [
+   "Jacob W.",
+   "a month ago",
+   "Fantastic service! The house looked amazing and I saved a weeks worth of cleaning. 3 dogs worth of hair all cleaned in one day. All appliances immaculate. Can’t say enough good things about this company! Thank you."
+  ],
+  [
+   "Gina C.",
+   "2 weeks ago",
+   "Super quick response and reasonable price. Came out the same day and hauled away my stuff! Thank you!"
+  ]
+ ],
+ "cols": [
+  "#3f9a12",
+  "#5b6166",
+  "#7cbf2a",
+  "#2d6e0d",
+  "#8a9a84"
+ ],
+ "qh2": "What needs to go?",
+ "qlede": "Tell us what you've got and where, and we'll call or text you back with a price.",
+ "steps": [
+  [
+   "Tell us what's going.",
+   "A rough idea is fine."
+  ],
+  [
+   "Get a price",
+   "by call or text."
+  ],
+  [
+   "We haul it and sweep up.",
+   "Done."
+  ]
+ ],
+ "chiplabel": "What do you need?",
+ "chips": [
+  "Junk removal",
+  "Garage cleanout",
+  "Property cleanout",
+  "Move-out",
+  "Trash / debris",
+  "Cleaning"
+ ],
+ "selects": [
+  [
+   "How much stuff?",
+   [
+    "A few items",
+    "*About half a trailer",
+    "A full trailer or more",
+    "Not sure"
+   ]
+  ],
+  [
+   "When?",
+   [
+    "*As soon as possible",
+    "This week",
+    "Just getting a price"
+   ]
+  ]
+ ],
+ "notesph": "What's going, which room or garage, gate codes…",
+ "footline": "Junk removal &amp; cleaning · San Tan Valley, Arizona"
+}

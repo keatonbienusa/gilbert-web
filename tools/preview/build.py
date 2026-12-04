@@ -80,6 +80,15 @@ ICO = {
  "smile": '<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/>',
  "apt": '<rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/>',
  "check": '<path d="M5 12l5 5 9-10"/>',
+ "truck": '<path d="M2 6h11v10H2zM13 9h4l4 4v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+ "trash": '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/>',
+ "wave": '<path d="M2 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/>',
+ "wrench": '<path d="M14.5 4a5 5 0 0 0-5.6 6.6L3 16.5V21h4.5l5.9-5.9A5 5 0 0 0 20 9.5l-3 3-3.5-1-1-3.5 3-3z"/>',
+ "sofa": '<path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/><path d="M3 12a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3zM5 17v2M19 17v2"/>',
+ "camera": '<path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/>',
+ "clip": '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10l2 2 4-4M9 16h6"/>',
+ "shield": '<path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+ "store": '<path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v8h14v-8M10 21v-5h4v5"/>',
 }
 
 FRAMES = {
@@ -104,6 +113,26 @@ FRAMES = {
 .frame img{width:100%;height:116%;object-fit:cover;display:block;will-change:transform}
 .g1{left:0;top:6%;width:50%}.g2{right:0;top:40%;width:46%}.g3{left:2%;bottom:0;width:58%}
 @media (max-width:640px){.frame{left:18%;width:70%}.slab{width:66%}.g1{width:58%}.g2{display:none}.g3{width:74%;left:0}}""",
+ # stage markup: <div class="sun"></div> then the .frame
+ "arch": """.sun{position:absolute;left:50%;top:-2%;width:78%;aspect-ratio:1;border-radius:50%;translate:-50% 0;background:radial-gradient(circle at 50% 60%,var(--acc2),var(--acc) 70%);opacity:.32;filter:blur(2px);will-change:transform}
+.frame{position:absolute;left:14%;top:6%;width:72%;height:80%;border-radius:999px 999px var(--r) var(--r);overflow:hidden;box-shadow:0 40px 80px -30px rgba(60,30,10,.5);border:6px solid rgba(255,255,255,.92);will-change:transform}
+.frame img{width:100%;height:116%;object-fit:cover;display:block;will-change:transform}
+.g1{left:0;top:10%;width:46%}.g2{right:0;top:46%;width:44%}.g3{left:4%;bottom:0;width:58%}
+@media (max-width:640px){.frame{left:16%;width:68%;height:74%}.g1{width:56%}.g2{display:none}.g3{width:76%;left:0}}""",
+ # stage markup: <div class="blob"></div> then the .frame
+ "wave": """.blob{position:absolute;left:6%;top:4%;width:88%;height:84%;background:linear-gradient(140deg,var(--acc2),var(--acc));border-radius:58% 42% 46% 54%/48% 56% 44% 52%;opacity:.28;animation:morph 14s ease-in-out infinite alternate;will-change:transform}
+.frame{position:absolute;left:10%;top:9%;width:80%;height:70%;border-radius:44% 56% 52% 48%/52% 44% 56% 48%;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,60,70,.5);will-change:transform}
+.frame img{width:100%;height:116%;object-fit:cover;display:block;will-change:transform}
+@keyframes morph{to{border-radius:42% 58% 54% 46%/56% 44% 52% 48%}}
+.g1{right:0;top:0;width:46%}.g2{left:0;top:56%;width:46%}.g3{right:2%;bottom:0;width:54%}
+@media (max-width:640px){.frame{height:62%;top:14%}.g1{width:58%}.g2{display:none}.g3{width:74%}}""",
+ # stage markup: <div class="stripe"></div> then the .frame (optionally with <span class="tag">)
+ "tilt": """.stripe{position:absolute;left:-6%;top:30%;width:112%;height:30%;background:repeating-linear-gradient(-45deg,var(--acc) 0 22px,transparent 22px 44px);opacity:.14;rotate:-8deg;will-change:transform}
+.frame{position:absolute;left:12%;top:7%;width:74%;height:74%;border-radius:var(--r);overflow:hidden;rotate:3deg;border:10px solid #fff;box-shadow:0 40px 80px -30px rgba(10,20,40,.55);will-change:transform}
+.frame img{width:100%;height:116%;object-fit:cover;display:block;will-change:transform}
+.tag{position:absolute;right:12px;top:12px;background:var(--acc);color:#fff;font:700 12px/1 var(--tagfont,inherit);letter-spacing:.12em;text-transform:uppercase;padding:8px 10px;border-radius:4px}
+.g1{left:0;top:2%;width:46%}.g2{right:0;top:50%;width:44%}.g3{left:2%;bottom:0;width:58%}
+@media (max-width:640px){.tag{display:none}.frame{left:14%;width:72%;height:68%}.g1{width:56%}.g2{display:none}.g3{width:76%;left:0}}""",
 }
 
 TEMPLATE = r"""<!DOCTYPE html>

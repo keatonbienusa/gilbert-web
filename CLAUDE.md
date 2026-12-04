@@ -11,6 +11,7 @@ who's interested. Outreach is never sent automatically: the owner reviews and se
 - `outreach/STYLE.md`: the rules every message follows. Read it before writing any outreach.
 - `outreach/drafts-DATE.md`: the day's drafts.
 - `tools/preview/`: builds preview sites (`fetch_place.py` gathers facts and the business's own photos, `build.py` turns `clients/<slug>/site.json` into `index.html`, `shoot.js` takes the phone screenshot). Steps in `tools/preview/README.md`.
+- `tools/send_folder.py`: checks a send list (`outreach/send-DATE.md`) against STYLE.md and splits it into one folder per business.
 - `clients/<business-slug>/index.html`: preview sites. `clients/rene-home-cleaning/` is the reference design: copy its structure, look and scroll effects for new sites, and change content, colours and icons to fit the business.
 
 ## Daily routine ("run today's prospects")

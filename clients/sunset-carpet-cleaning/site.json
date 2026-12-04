@@ -1,0 +1,241 @@
+{
+ "slug": "sunset-carpet-cleaning",
+ "short": "Sunset Carpet Cleaning",
+ "title": "Sunset Carpet Cleaning | Carpet, Upholstery &amp; Tile Cleaning in Mesa, AZ",
+ "desc": "Sunset Carpet Cleaning: carpet, upholstery and tile &amp; grout cleaning for homes and businesses in Mesa, AZ. Call (480) 835-1919.",
+ "fonts": "family=Alegreya:wght@500;700&family=Source+Sans+3:wght@400;500;600",
+ "headfont": "Alegreya,Georgia,serif",
+ "bodyfont": "\"Source Sans 3\"",
+ "headw": "700",
+ "headls": "-.01em",
+ "qw": "500",
+ "notes": "VOICE: warm and long-standing; customers have used them for a decade or more and call Jeff and Julie by name.\n   IDEA: their own logo, a desert sunset. Warm orange and sand, an arched photo like the sun on their van.\n   PICTURE: their own van photo, framed in an arch with a soft sun behind it.\n   COLOUR and TYPE: sand, deep brown, sunset orange; reviews go dusk brown. Alegreya + Source Sans 3.\n   Services are the three on their van (photo p0): carpet, upholstery, tile &amp; grout. Commercial work is from a review (a restaurant).\n   The van shows sunsetcarpetcleaning.com, which is now a parked domain. Logo cropped from their own upload (p3).\n   TODO before going live: confirm who's who in the staff photos (likely Jeff, Julie and Alberto) and add names;\n   service area; whether they want prices. Background image is CC0 stock (rawpixel), not their work.",
+ "pal": {
+  "bg": "#fbf6ef",
+  "ink": "#3a2416",
+  "soft": "#7a6150",
+  "line": "#eee2d3",
+  "card": "#ffffff",
+  "tint": "#f5ebdd",
+  "tintA": "rgba(244,233,218,.9)",
+  "acc": "#d2640f",
+  "acc2": "#f3a93b",
+  "acc3": "#fbe6cc",
+  "star": "#e9a21c",
+  "accShadow": "rgba(210,100,15,.45)",
+  "kdark": "#f7b25a"
+ },
+ "dark": {
+  "bg": "#24160f",
+  "ink": "#f8efe6",
+  "soft": "#bfa996",
+  "line": "#3a281d",
+  "card": "#2e1d14",
+  "tint": "#291a12"
+ },
+ "radius": "16px",
+ "btnr": "999px",
+ "icr": "50%",
+ "em": "italic",
+ "bg": "{{bg:living-room-grey-sofa.jpg}}",
+ "bgpos": "center 50%",
+ "bgop": "0.6",
+ "bgdrop": "0.32",
+ "logocss": ".logo img{height:46px;width:auto;flex:none}\n.logo span{display:none}",
+ "logo": "<img src=\"{{png:src/logo.png}}\" alt=\"Sunset Carpet Cleaning\"><span>Sunset Carpet Cleaning</span>",
+ "frame": "arch",
+ "stage": "    <div class=\"sun\" data-speed=\"-.16\"></div>\n    <div class=\"frame\" data-speed=\"-.04\"><img src=\"{{img:src/photos/p0.jpg|1000}}\" alt=\"\" data-speed-img=\".06\" style=\"object-position:30% 50%\"></div>\n    <div class=\"glass g1\" data-speed=\"-.14\"><div class=\"muted\">Google rating</div><div style=\"display:flex;align-items:baseline;gap:12px\"><span class=\"big\">5.0</span><span class=\"stars\">★★★★★</span></div><div class=\"muted\" style=\"margin-top:6px\">from 22 reviews</div></div>\n    <div class=\"glass g2\" data-speed=\".1\"><div style=\"font-weight:700\"><span class=\"dot\"></span>Customers for 10+ years</div><div class=\"muted\" style=\"margin-top:4px\">Homes, restaurants and offices</div></div>\n    <div class=\"glass g3\" data-speed=\".2\"><span class=\"stars\" style=\"font-size:14px\">★★★★★</span><div style=\"margin:8px 0 10px;font-size:16px;line-height:1.5\">“Not only do the stains not come back, the carpet looks just vacuumed for weeks.”</div><div class=\"muted\">Danna E. · Google review</div></div>",
+ "worknav": "Meet us",
+ "whynav": "Why us",
+ "phonefmt": "(480) 835-1919",
+ "phone": "4808351919",
+ "kicker": "Mesa, AZ · Carpet, upholstery &amp; tile",
+ "h1": "Carpet cleaning Mesa <em>keeps coming back to.</em>",
+ "lede": "Carpet, upholstery and tile &amp; grout cleaning from Jeff, Julie and their crew, for homes and businesses around Mesa.",
+ "cta": "Book a cleaning",
+ "mobcta": "Call to book",
+ "proof": "Rated 5.0 from 22 Google reviews",
+ "stats": [
+  [
+   "5.0",
+   "Google rating",
+   "5.0",
+   "1"
+  ],
+  [
+   "22",
+   "Google reviews",
+   "22"
+  ],
+  [
+   "Mon–Fri",
+   "8am to 5pm"
+  ],
+  [
+   "Commercial",
+   "restaurants too"
+  ]
+ ],
+ "svch2": "Carpets, couches<br>and the grout lines.",
+ "svclede": "The three things on the side of the van, done properly.",
+ "svctodo": "// Services from their van; commercial and spot follow-up from reviews. TODO: confirm anything else (rugs, pet treatment, water damage).",
+ "svc": [
+  [
+   "spark",
+   "Carpet cleaning",
+   "Stains that stay gone and carpet that looks freshly vacuumed for weeks."
+  ],
+  [
+   "sofa",
+   "Upholstery cleaning",
+   "Sofas and chairs brought back to life."
+  ],
+  [
+   "grid",
+   "Tile &amp; grout cleaning",
+   "Floors and grout lines cleaned down to the original color."
+  ],
+  [
+   "store",
+   "Commercial cleaning",
+   "Restaurants and businesses on a regular schedule."
+  ],
+  [
+   "cal",
+   "Flexible scheduling",
+   "Booked around your home or your business hours."
+  ],
+  [
+   "drop",
+   "Spot follow-ups",
+   "If an old spill shows up after the carpet dries, they come back for it."
+  ]
+ ],
+ "work": {
+  "layout": "row",
+  "kicker": "Meet us",
+  "quote": "“If you want a fair price for top-notch service and results, <span>then call Jeff and Julie!</span>”",
+  "note": "Danna E., Google review. Photos are Sunset Carpet Cleaning's own.",
+  "photos": [
+   [
+    "{{img:src/photos/p4.jpg|640}}",
+    "A member of the Sunset Carpet Cleaning team outside a home",
+    ""
+   ],
+   [
+    "{{img:src/photos/p5.jpg|640}}",
+    "A member of the Sunset Carpet Cleaning team on the phone at the office",
+    ""
+   ],
+   [
+    "{{img:src/photos/p1.jpg|640}}",
+    "A Sunset Carpet Cleaning technician in front of the van",
+    ""
+   ]
+  ]
+ },
+ "whyq": "“One time my husband tried a different company due to some promotion <span>and the difference was incredible.</span>”",
+ "whynote": "Danna E., a customer for many years.",
+ "why": [
+  [
+   "Customers stay for years",
+   "Reviewers talk about 10, 13, “many, many years.”"
+  ],
+  [
+   "You know who you're calling",
+   "Customers ask for Jeff and Julie by name."
+  ],
+  [
+   "Knowledgeable",
+   "“Extremely knowledgeable on the process and techniques.”"
+  ],
+  [
+   "They make it right",
+   "Spots that show up later get treated within days."
+  ]
+ ],
+ "revh2": "What Mesa says.",
+ "rating": "5.0",
+ "count": 22,
+ "maps": "https://maps.google.com/?cid=14756500494567935044",
+ "reviews": [
+  [
+   "Danna E.",
+   "2 years ago",
+   "We have been loyal to Sunset Carpet for many, many years and we have never ever been disappointed. One time my husband tried a different company due to some promotion and the difference was incredible. They did not even come close to comparing to the quality work Sunset Carpet Cleaning does. Not only do the stains not come back, the carpet looks just vacuumed for weeks. Don't waste your time looking elsewhere. If you want a fair price for top-notch service and results - then call Jeff and Julie!"
+  ],
+  [
+   "Dale P.",
+   "10 years ago",
+   "Can't say enough good things about Jeff and Julie. Fast, courteous service, and carpets always look great! I've referred hundreds of clients to Sunset Carpet Cleaning, and I've been using them myself for years. Thank you for your continued professional service! Try them, you won't be disappointed."
+  ],
+  [
+   "Sara S.",
+   "10 years ago",
+   "We love Sunset Carpet Cleaning! We have been using them for the last 13 years. They are extremely knowledgeable on the process and techniques and are very customer focused. They are dependable and trustworthy. I have recommended them to several people and all love them!"
+  ],
+  [
+   "Tajauna S.",
+   "4 years ago",
+   "I called Sunset Carpet Cleaning and was very satisfied with Alberto's work, he was very friendly and professional and my carpet looks fantastic!! I will be using Sunset Carpet Cleaning again I highly recommend them. Thank you Alberto for a job well done! 🙂"
+  ],
+  [
+   "Lindsay G.",
+   "5 years ago",
+   "We have been using Sunset Carpet Cleaning for well over a decade in our restaurant. Throughout COVID pandemic, they have been very flexible with scheduling. … I contacted Julie and Jeff and they had someone out a couple days after to treat the spots! It looked great! We appreciate the quality and timely services they perform."
+  ]
+ ],
+ "cols": [
+  "#d2640f",
+  "#8a5a3c",
+  "#e48a2a",
+  "#a33f12",
+  "#b9845a"
+ ],
+ "qh2": "Let's get you on the schedule.",
+ "qlede": "Tell us the rooms and pieces, and Julie will call you back to set a time.",
+ "steps": [
+  [
+   "Send your request.",
+   "About a minute."
+  ],
+  [
+   "Get a call back",
+   "with a price and a time."
+  ],
+  [
+   "Enjoy carpet that stays clean.",
+   "For weeks."
+  ]
+ ],
+ "chiplabel": "What needs cleaning?",
+ "chips": [
+  "Carpet",
+  "Upholstery",
+  "Tile &amp; grout",
+  "Business / commercial",
+  "Spot treatment"
+ ],
+ "selects": [
+  [
+   "Rooms of carpet",
+   [
+    "1",
+    "2",
+    "*3",
+    "4",
+    "5+",
+    "None"
+   ]
+  ],
+  [
+   "Home or business?",
+   [
+    "*Home",
+    "Business"
+   ]
+  ]
+ ],
+ "notesph": "Rooms, furniture pieces, pets, problem spots…",
+ "footline": "Carpet, upholstery &amp; tile cleaning · Mesa, Arizona"
+}

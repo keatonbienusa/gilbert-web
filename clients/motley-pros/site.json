@@ -1,0 +1,223 @@
+{
+ "slug": "motley-pros",
+ "short": "Motley Pros",
+ "title": "Motley Pros | Pool Tile Cleaning &amp; Calcium Removal in Mesa, AZ",
+ "desc": "Motley Pros: pool tile cleaning, calcium removal and power washing in Mesa, AZ. Call (480) 375-0022.",
+ "fonts": "family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;600",
+ "headfont": "\"Bricolage Grotesque\",system-ui,sans-serif",
+ "bodyfont": "\"DM Sans\"",
+ "headw": "800",
+ "headls": "-.035em",
+ "qw": "600",
+ "notes": "VOICE: proud of the result; every review is about tile that looks brand new again and Tyler explaining the process.\n   IDEA: the tile itself: cobalt pool-tile blue with a sunny yellow, a courtyard pool faded behind.\n   PICTURE: CC0 stock close-up of blue pool tile in a round frame. They have no photos of their own on Google (customers'\n   photos are not used), so nothing here is presented as their work. TODO: get before-and-after photos from Tyler.\n   COLOUR and TYPE: warm white, ink navy, cobalt, sun yellow; reviews go deep navy. Bricolage Grotesque + DM Sans.\n   TODO before going live: the reviews are 4 to 5 years old; confirm Motley Pros still does tile and calcium work and what else\n   they offer. Reviews name both \"bead blasting\" and a \"salt blaster method\"; confirm which to name. Confirm service area.\n   Background and hero images are CC0 stock (rawpixel).",
+ "pal": {
+  "bg": "#faf8f3",
+  "ink": "#13213a",
+  "soft": "#5a6478",
+  "line": "#e9e4d8",
+  "card": "#ffffff",
+  "tint": "#f2eee4",
+  "tintA": "rgba(240,236,226,.9)",
+  "acc": "#0b5bc4",
+  "acc2": "#ffc83d",
+  "acc3": "#dde9fb",
+  "star": "#f2b01e",
+  "accShadow": "rgba(11,91,196,.42)",
+  "kdark": "#ffd25e"
+ },
+ "dark": {
+  "bg": "#0d1629",
+  "ink": "#eef2fa",
+  "soft": "#9aa6bf",
+  "line": "#1d2944",
+  "card": "#131f38",
+  "tint": "#101a30"
+ },
+ "radius": "14px",
+ "btnr": "12px",
+ "icr": "12px",
+ "em": "normal",
+ "bg": "{{bg:courtyard-pool.jpg}}",
+ "bgpos": "center 60%",
+ "bgop": "0.6",
+ "bgdrop": "0.32",
+ "logocss": ".logo i{width:42px;height:42px;border-radius:12px;background:var(--acc);display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:8px;flex:none}\n.logo i u{display:block;border-radius:3px;background:#fff}.logo i u:nth-child(2),.logo i u:nth-child(3){background:var(--acc2)}\n.logo b{display:block;font:800 21px \"Bricolage Grotesque\",sans-serif;letter-spacing:-.04em}\n.logo small{display:block;font:600 10.5px \"DM Sans\",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}",
+ "logo": "<i><u></u><u></u><u></u><u></u></i><span><b>Motley Pros</b><small>Pool tile · Mesa</small></span>",
+ "frame": "circle",
+ "stage": "    <div class=\"ring\" data-speed=\"-.18\"></div>\n    <div class=\"frame\" data-speed=\"-.05\"><img src=\"{{img:src/stock/pool-tiles.jpg|900}}\" alt=\"\" data-speed-img=\".06\"></div>\n    <div class=\"glass g1\" data-speed=\"-.14\"><div class=\"muted\">Google rating</div><div style=\"display:flex;align-items:baseline;gap:12px\"><span class=\"big\">5.0</span><span class=\"stars\">★★★★★</span></div><div class=\"muted\" style=\"margin-top:6px\">from 29 reviews</div></div>\n    <div class=\"glass g2\" data-speed=\".1\"><div style=\"font-weight:700\"><span class=\"dot\"></span>Estimate in person</div><div class=\"muted\" style=\"margin-top:4px\">Tyler comes out and explains the process</div></div>\n    <div class=\"glass g3\" data-speed=\".2\"><span class=\"stars\" style=\"font-size:14px\">★★★★★</span><div style=\"margin:8px 0 10px;font-size:16px;line-height:1.5\">“Made our 3 year old calcified pool tile look brand new.”</div><div class=\"muted\">David N. · Google review</div></div>",
+ "worknav": "Results",
+ "whynav": "Why us",
+ "phonefmt": "(480) 375-0022",
+ "phone": "4803750022",
+ "kicker": "Mesa, AZ · Pool tile &amp; calcium removal",
+ "h1": "Calcium lines, <em>gone.</em>",
+ "lede": "Pool tile cleaning and calcium removal around Mesa from Tyler at Motley Pros, with a blasting method customers say leaves tile looking new without scratching it.",
+ "cta": "Get an estimate",
+ "mobcta": "Get an estimate",
+ "proof": "Rated 5.0 from 29 Google reviews",
+ "stats": [
+  [
+   "5.0",
+   "Google rating",
+   "5.0",
+   "1"
+  ],
+  [
+   "29",
+   "Google reviews",
+   "29"
+  ],
+  [
+   "7 days",
+   "8am to 8pm"
+  ],
+  [
+   "Tile + calcium",
+   "brought back to new"
+  ]
+ ],
+ "svch2": "That white line<br>doesn't have to stay.",
+ "svclede": "Tile that shines again, and nothing scratched along the way.",
+ "svctodo": "// From the reviews. TODO: confirm the current list of services with Tyler.",
+ "svc": [
+  [
+   "grid",
+   "Pool tile cleaning",
+   "Tile brought back to a beautiful shine, the hard-to-reach spots included."
+  ],
+  [
+   "spark",
+   "Calcium removal",
+   "Thick calcium lines blasted off, with no scratching or damage."
+  ],
+  [
+   "drop",
+   "Power washing",
+   "Pebble finishes and surfaces power washed clean."
+  ],
+  [
+   "clip",
+   "In-person estimates",
+   "Tyler comes out, looks at the pool and gives you a price."
+  ],
+  [
+   "chat",
+   "Explained step by step",
+   "You'll know how the process works before it starts."
+  ],
+  [
+   "sun",
+   "Summer-ready",
+   "A pool you're not embarrassed to have friends over to."
+  ]
+ ],
+ "work": {
+  "layout": "row",
+  "kicker": "Results",
+  "quote": "“The tiles were left with <span>a beautiful shine to it.</span>”",
+  "note": "Betty R., Google review.",
+  "photos": []
+ },
+ "whyq": "“The bead blasting method used took care of our calcium line <span>and now we aren’t embarrassed to have friends and family over to swim!</span>”",
+ "whynote": "Alli H., Google review.",
+ "why": [
+  [
+   "The price holds",
+   "One customer got a quote in November and paid the same price when they booked later."
+  ],
+  [
+   "Thorough",
+   "Difficult spots get gone over multiple times until it's right."
+  ],
+  [
+   "Explains everything",
+   "You'll understand the process before the work starts."
+  ],
+  [
+   "Fair pricing",
+   "“Very competitive,” “very reasonable,” say customers."
+  ]
+ ],
+ "revh2": "What pool owners say.",
+ "rating": "5.0",
+ "count": 29,
+ "maps": "https://maps.google.com/?cid=9743283082675588795",
+ "reviews": [
+  [
+   "Alli H.",
+   "4 years ago",
+   "We had a very thick calcium line that built up in our pool, but Tyler quickly came out and made our pool look brand new again! The bead blasting method used took care of our calcium line and now we aren’t embarrassed to have friends and family over to swim! Tyler was professional, friendly, and explained everything so we knew how the process works. Thanks for making our pool summer-ready!"
+  ],
+  [
+   "David N.",
+   "5 years ago",
+   "Tyler was on time, professional, thorough, and made our 3 year old calcified pool tile look brand new. No scratching or damage with his salt blaster method. I would recommend to our friends."
+  ],
+  [
+   "Betty R.",
+   "4 years ago",
+   "This Company did an excellent job cleaning the tiles on the pool. It was professional and he was so detailed. The tiles were left with a beautiful shine to it. Thank you Motley Pros for your beautiful work. Their price was very reasonable. I would highly recommend Motley Pros to anyone - a job well done."
+  ],
+  [
+   "Fred S.",
+   "4 years ago",
+   "Tyler did an excellent job!! He gave us a very competitive price. He was extremely professional from the time he came out for the estimate until the job was complete. He was very thorough with the cleaning of the tile and went over the difficult to clean areas multiple times to make sure it was done right. Highly recommended!! …"
+  ],
+  [
+   "Robert W.",
+   "4 years ago",
+   "Motley Pros are awesome! Tyler was great i recieved a quote in November and it was the same price when we finally ask them to clean our tiles and power wash the peppletec. He was on time, professional, friendly … I highly recommend this company."
+  ]
+ ],
+ "cols": [
+  "#0b5bc4",
+  "#d9a21c",
+  "#3b74c9",
+  "#13213a",
+  "#5a6478"
+ ],
+ "qh2": "Get your tile back.",
+ "qlede": "Tell Tyler about the pool and he'll set up a time to come out for an estimate.",
+ "steps": [
+  [
+   "Send your request.",
+   "About a minute."
+  ],
+  [
+   "Tyler comes out",
+   "and gives you a price."
+  ],
+  [
+   "Tile that looks brand new.",
+   "Go swim."
+  ]
+ ],
+ "chiplabel": "What do you need?",
+ "chips": [
+  "Tile cleaning",
+  "Calcium removal",
+  "Power washing",
+  "Not sure yet"
+ ],
+ "selects": [
+  [
+   "Pool size",
+   [
+    "Small",
+    "*Medium",
+    "Large",
+    "Not sure"
+   ]
+  ],
+  [
+   "How bad is the buildup?",
+   [
+    "Light",
+    "*Noticeable",
+    "Heavy"
+   ]
+  ]
+ ],
+ "notesph": "How long since the tile was cleaned, pool finish, best time to come out…",
+ "footline": "Pool tile cleaning &amp; calcium removal · Mesa, Arizona"
+}
